@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e4/1_taipei_sunrise_panorama_dxr_edit_pangen_141215_1.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/1_taipei_sunrise_panorama_dxr_edit_pangen_141215_1.jpg/1920px-1_taipei_sunrise_panorama_dxr_edit_pangen_141215_1.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/e/e4/1_taipei_sunrise_panorama_dxr_edit_pangen_141215_1.jpg",
+  "width": 2560,
+  "height": 1444,
+  "color": "#565059",
+  "luminance": 0.32
+}

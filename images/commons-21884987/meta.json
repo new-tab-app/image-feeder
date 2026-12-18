@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/18/Eta_Carinae_Nebula.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Eta_Carinae_Nebula.jpg/1920px-Eta_Carinae_Nebula.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Eta_Carinae_Nebula.jpg/1920px-Eta_Carinae_Nebula.jpg",
+  "width": 1920,
+  "height": 935,
+  "color": "#654d53",
+  "luminance": 0.33
+}

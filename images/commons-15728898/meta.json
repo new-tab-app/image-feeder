@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b3/LRO_Tycho_Central_Peak.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/LRO_Tycho_Central_Peak.jpg/1920px-LRO_Tycho_Central_Peak.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/b/b3/LRO_Tycho_Central_Peak.jpg",
+  "width": 2560,
+  "height": 1176,
+  "color": "#393939",
+  "luminance": 0.22
+}

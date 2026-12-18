@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/1c/PIA22349_%E2%80%93_Gullies_of_Matara_Crater.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/PIA22349_%E2%80%93_Gullies_of_Matara_Crater.jpg/1920px-PIA22349_%E2%80%93_Gullies_of_Matara_Crater.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/1/1c/PIA22349_%E2%80%93_Gullies_of_Matara_Crater.jpg",
+  "width": 2560,
+  "height": 1600,
+  "color": "#483e3c",
+  "luminance": 0.25
+}

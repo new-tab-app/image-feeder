@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/17/Krokusse_violett.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Krokusse_violett.jpg/1920px-Krokusse_violett.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/1/17/Krokusse_violett.jpg",
+  "width": 2400,
+  "height": 1600,
+  "color": "#80794e",
+  "luminance": 0.47
+}

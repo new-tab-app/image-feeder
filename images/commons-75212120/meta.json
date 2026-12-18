@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/2/2e/Moonlight_in_the_Sahara.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Moonlight_in_the_Sahara.jpg/1920px-Moonlight_in_the_Sahara.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Moonlight_in_the_Sahara.jpg",
+  "width": 2560,
+  "height": 1709,
+  "color": "#563c3e",
+  "luminance": 0.27
+}

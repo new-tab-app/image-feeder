@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/0/03/Milky_way_seen_from_bolivian_high_altiplano_03.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Milky_way_seen_from_bolivian_high_altiplano_03.jpg/1920px-Milky_way_seen_from_bolivian_high_altiplano_03.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/0/03/Milky_way_seen_from_bolivian_high_altiplano_03.jpg",
+  "width": 2560,
+  "height": 1707,
+  "color": "#41304a",
+  "luminance": 0.23
+}
