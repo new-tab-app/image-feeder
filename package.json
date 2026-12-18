@@ -1,0 +1,25 @@
+{
+  "name": "image-feeder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The curated wallpaper catalog for the Mithu new tab extension, published to GitHub Pages.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "check": "node src/build.mjs --check",
+    "test": "vitest run",
+    "format": "prettier --write \"src/**/*.mjs\" \"tests/**/*.mjs\" \"catalog/*.json\" \"*.md\"",
+    "format:check": "prettier --check \"src/**/*.mjs\" \"tests/**/*.mjs\" \"catalog/*.json\""
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3",
+    "vitest": "5.1.2"
+  }
+}

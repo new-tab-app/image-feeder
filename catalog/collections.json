@@ -1,0 +1,7 @@
+[
+  { "id": "landscape", "name": "Landscapes" },
+  { "id": "city", "name": "Cityscapes" },
+  { "id": "space", "name": "Space" },
+  { "id": "wildlife", "name": "Wildlife" },
+  { "id": "botanical", "name": "Botanicals" }
+]

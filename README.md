@@ -1,2 +1,125 @@
 # image-feeder
-fetch new images all arond the web
+
+The wallpaper catalog for the Mithu new tab extension: a slowly growing,
+hand-approved gallery of rich background pictures.
+
+The catalog is published to GitHub Pages:
+
+- **https://new-tab-app.github.io/image-feeder/** shows every picture with its credit
+- **https://new-tab-app.github.io/image-feeder/catalog.json** is what the extension reads
+
+The extension fetches `catalog.json` about once a day and keeps the last good
+copy, so new pictures reach users without a new extension release. If the
+catalog can't be reached, the extension uses the list it was built with.
+
+## How it works
+
+```
+catalog/items.json ──► src/build.mjs ──► gh-pages branch ──► GitHub Pages ──► extension
+  (hand-curated)        download, resize,   catalog.json
+                        measure, credit     images/<id>/{full,medium,thumb}.webp
+```
+
+1. `catalog/collections.json` lists the collections, in gallery order.
+2. `catalog/items.json` lists every picture: where to download it, who made it
+   and its license.
+3. The **Publish** workflow runs on every change to `main` (and weekly to
+   retry failed downloads). It downloads each new picture once, makes three
+   WebP sizes, measures its average colour and brightness, and publishes the
+   result to the `gh-pages` branch as a single commit, so old pictures don't
+   pile up in the history.
+
+Pictures are copied, not linked, so they load fast, never break when the
+source moves, and are the same size and format every time.
+
+## Adding a picture
+
+Add an entry to `catalog/items.json`, check it, and open a pull request:
+
+```json
+{
+  "id": "commons-79884745",
+  "kind": "still",
+  "name": "Mist in Thung Salaeng Luang",
+  "collection": "landscape",
+  "tags": ["mist", "morning"],
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/8f/Foggy_day_Thung_Salaeng_Luang.jpg"
+  ],
+  "credit": "BerryJ",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Foggy_day_Thung_Salaeng_Luang.jpg",
+  "addedOn": "2026-12-18"
+}
+```
+
+| Field        | Meaning                                                                                                        |
+| ------------ | -------------------------------------------------------------------------------------------------------------- |
+| `id`         | Never changes once published: users' chosen wallpaper is saved by this id. Lowercase words joined by `-`.      |
+| `kind`       | `still` for now. `live` (short video loops) comes later.                                                       |
+| `collection` | One of the ids in `collections.json`.                                                                          |
+| `tags`       | Up to 12 lowercase words (mood, time of day, season, colour). Used later to match pictures to the moment.      |
+| `downloads`  | Addresses to download from, tried in order. Put the full-size original first and a smaller copy as a fallback. |
+| `license`    | One of the licenses in `src/catalog.mjs` (CC0, public domain, CC BY, CC BY-SA). Anything else is refused.      |
+| `source`     | The page the picture came from, linked from the credit.                                                        |
+
+A picture must be at least 1600px on its long side. Published sizes are 2560px
+(`full`), 1600px (`medium`) and 480px (`thumb`); smaller pictures are never
+enlarged.
+
+```bash
+npm ci
+npm run check            # checks catalog/ without downloading anything
+npm test
+npm run build            # builds everything into ./site (downloads every picture)
+```
+
+`node src/build.mjs --only <id>` rebuilds one picture. Changing `RECIPE` in
+`src/process.mjs` rebuilds them all on the next run.
+
+## Published format (`catalog.json`, version 1)
+
+```json
+{
+  "version": 1,
+  "generatedAt": "2026-12-18T04:23:00.000Z",
+  "collections": [{ "id": "landscape", "name": "Landscapes" }],
+  "items": [
+    {
+      "id": "commons-79884745",
+      "kind": "still",
+      "name": "Mist in Thung Salaeng Luang",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1709,
+      "color": "#5f656d",
+      "luminance": 0.39,
+      "files": {
+        "thumb": "images/commons-79884745/thumb.webp",
+        "medium": "images/commons-79884745/medium.webp",
+        "full": "images/commons-79884745/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Foggy_day_Thung_Salaeng_Luang.jpg",
+        "credit": "BerryJ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    }
+  ]
+}
+```
+
+File paths are relative to `catalog.json`. `color` is the average colour (shown
+while the picture loads), and `luminance` is its average brightness from 0
+(black) to 1 (white). New fields may be added within version 1; anything
+that would break older extensions gets a new version number.
+
+## Licenses
+
+The code in this repository is under the Apache License 2.0 (`LICENSE`). **The
+pictures are not**: each keeps its own license, listed in `catalog/items.json`
+and `catalog.json` and shown with its credit wherever it appears.
