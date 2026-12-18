@@ -1,0 +1,66 @@
+# Builds the wallpaper catalog and publishes it to the gh-pages branch, which
+# GitHub Pages serves at https://new-tab-app.github.io/image-feeder/.
+#
+# Runs when the catalog or the build changes on main, once a week (to retry
+# pictures that couldn't be downloaded), and by hand.
+name: Publish
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catalog/**"
+      - "src/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/publish.yml"
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --omit=dev --no-audit --no-fund
+
+      # The published site, so pictures built before are reused, not downloaded again
+      - name: Check out the published site
+        run: |
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch --depth=1 origin gh-pages
+            git worktree add --detach site origin/gh-pages
+          else
+            mkdir site
+          fi
+
+      - name: Build
+        run: node src/build.mjs --out site
+
+      # One commit with only the current files, so old pictures don't pile up
+      # in the history and the repository stays small
+      - name: Publish
+        working-directory: site
+        run: |
+          [ -d .git ] || [ -f .git ] || git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan publish
+          git add -A
+          git commit -q -m "Publish ${GITHUB_SHA::7}: $(jq '.items | length' catalog.json) pictures"
+          git push --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" publish:gh-pages
