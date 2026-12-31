@@ -5,12 +5,18 @@
  * shows them. catalog/items.json lists every wallpaper: where to download it,
  * who made it and under which license. The build turns these into the
  * published catalog.json and the image files.
+ *
+ * A "depth" picture also has a cutout, catalog/masks/<id>.png: white where the
+ * subject is, black where the sky is. The extension draws its clock between
+ * the picture and the cutout.
  */
-import { readFile } from "node:fs/promises"
+import { access, readFile } from "node:fs/promises"
 import { join } from "node:path"
 
 export const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
-export const KINDS = ["still"]
+export const KINDS = ["still", "depth"]
+/** Depth pictures are cropped to this shape, so the cutout always lines up */
+export const DEPTH_ASPECT = 16 / 9
 const DATE = /^\d{4}-\d{2}-\d{2}$/
 const TAG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 
@@ -60,6 +66,36 @@ export function checkCollections(collections) {
   return problems
 }
 
+function fraction(value) {
+  return typeof value === "number" && value >= 0 && value <= 1
+}
+
+/** Problems with the fields only depth pictures have */
+function checkDepth({ id, crop, peak }) {
+  const problems = []
+  if (!String(id).startsWith("depth-")) {
+    problems.push('a depth picture\'s id must start with "depth-"')
+  }
+  if (
+    ![crop?.left, crop?.top, crop?.width, crop?.height].every(fraction) ||
+    crop.width === 0 ||
+    crop.height === 0 ||
+    crop.left + crop.width > 1.0001 ||
+    crop.top + crop.height > 1.0001
+  ) {
+    problems.push("crop must be left, top, width and height within 0 to 1")
+  }
+  if (!fraction(peak)) {
+    problems.push("peak must be how far down the crop the subject starts (0-1)")
+  }
+  return problems
+}
+
+/** Where a depth picture's cutout is kept */
+export function maskPath(dir, id) {
+  return join(dir, "masks", `${id}.png`)
+}
+
 /** Problems with one wallpaper entry, as readable sentences */
 export function checkItem(item, collectionIds) {
   const problems = []
@@ -105,6 +141,9 @@ export function checkItem(item, collectionIds) {
   if (!DATE.test(item?.addedOn ?? "")) {
     add("addedOn must be a date like 2026-12-18")
   }
+  if (item?.kind === "depth") {
+    checkDepth(item).forEach(add)
+  }
   return problems
 }
 
@@ -127,6 +166,19 @@ export function checkCatalog({ collections, items }) {
       problems.push(`${where}: id is used twice`)
     }
     seen.add(item?.id)
+  }
+  return problems
+}
+
+/** Depth pictures whose cutout file is missing, as readable sentences */
+export async function checkMasks(dir, items) {
+  const problems = []
+  for (const { id } of items.filter(({ kind }) => kind === "depth")) {
+    try {
+      await access(maskPath(dir, id))
+    } catch {
+      problems.push(`${id}: masks/${id}.png is missing`)
+    }
   }
   return problems
 }

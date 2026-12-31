@@ -1,4 +1,5 @@
 [
+  { "id": "depth", "name": "Depth scenes" },
   { "id": "landscape", "name": "Landscapes" },
   { "id": "city", "name": "Cityscapes" },
   { "id": "space", "name": "Space" },

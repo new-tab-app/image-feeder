@@ -11,15 +11,16 @@
  * changed. A picture that can't be downloaded keeps its last good files; a
  * new one that fails is left out and tried again on the next run.
  */
+import { createHash } from "node:crypto"
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 import { parseArgs } from "node:util"
 
-import { checkCatalog, readCatalog } from "./catalog.mjs"
+import { checkCatalog, checkMasks, maskPath, readCatalog } from "./catalog.mjs"
 import { createDownloader } from "./download.mjs"
 import { renderPreview } from "./preview.mjs"
-import { processImage, RECIPE } from "./process.mjs"
+import { processDepth, processImage, RECIPE } from "./process.mjs"
 
 export const CATALOG_VERSION = 1
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..")
@@ -36,22 +37,40 @@ function sameList(a = [], b = []) {
   return a.length === b.length && a.every((value, i) => value === b[i])
 }
 
+/** Changes when a depth picture's crop or cutout does; undefined for others */
+function layersKey(item, mask) {
+  return (
+    mask &&
+    createHash("sha256")
+      .update(JSON.stringify(item.crop))
+      .update(mask)
+      .digest("hex")
+  )
+}
+
 /** Builds one picture, or reuses its files; returns its facts or throws */
-async function buildImage(item, dir, download, rebuild) {
+async function buildImage(item, dir, download, rebuild, mask) {
+  const layers = layersKey(item, mask)
   const metaPath = join(dir, "meta.json")
   const previous = await readJson(metaPath)
   const current =
-    previous?.recipe === RECIPE && sameList(previous.downloads, item.downloads)
+    previous?.recipe === RECIPE &&
+    previous.layers === layers &&
+    sameList(previous.downloads, item.downloads)
   if (current && !rebuild) {
     return { facts: previous, built: false }
   }
   const errors = []
   for (const url of item.downloads) {
     try {
-      const facts = await processImage(await download(url), dir)
+      const bytes = await download(url)
+      const facts = mask
+        ? await processDepth(bytes, mask, item.crop, dir)
+        : await processImage(bytes, dir)
       const meta = {
         recipe: RECIPE,
         downloads: item.downloads,
+        layers,
         from: url,
         ...facts
       }
@@ -83,8 +102,13 @@ function publishedItem(item, facts) {
     files: {
       thumb: `${base}/thumb.webp`,
       medium: `${base}/medium.webp`,
-      full: `${base}/full.webp`
+      full: `${base}/full.webp`,
+      ...(item.kind === "depth" && {
+        foreground: `${base}/foreground.webp`,
+        foregroundMedium: `${base}/foreground-medium.webp`
+      })
     },
+    ...(item.kind === "depth" && { peak: item.peak }),
     attribution: {
       source: item.source,
       credit: item.credit,
@@ -120,7 +144,10 @@ export async function build({
   warn = (message) => console.log(`::warning::${message}`)
 } = {}) {
   const catalog = await readCatalog(catalogDir)
-  const problems = checkCatalog(catalog)
+  const problems = [
+    ...checkCatalog(catalog),
+    ...(await checkMasks(catalogDir, catalog.items))
+  ]
   if (problems.length) {
     throw new Error(`The catalog has problems:\n- ${problems.join("\n- ")}`)
   }
@@ -134,7 +161,10 @@ export async function build({
         item,
         join(imagesDir, item.id),
         download,
-        only === item.id
+        only === item.id,
+        item.kind === "depth"
+          ? await readFile(maskPath(catalogDir, item.id))
+          : undefined
       )
       if (result.stale) {
         warn(`${item.id}: kept the last good files (${result.stale})`)
@@ -179,8 +209,12 @@ async function main() {
     }
   })
   if (values.check) {
-    const catalog = await readCatalog(join(ROOT, "catalog"))
-    const problems = checkCatalog(catalog)
+    const dir = join(ROOT, "catalog")
+    const catalog = await readCatalog(dir)
+    const problems = [
+      ...checkCatalog(catalog),
+      ...(await checkMasks(dir, catalog.items))
+    ]
     if (problems.length) {
       console.error(`The catalog has problems:\n- ${problems.join("\n- ")}`)
       process.exit(1)
