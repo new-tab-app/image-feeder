@@ -1,5 +1,120 @@
 [
   {
+    "id": "depth-machapuchare",
+    "kind": "depth",
+    "name": "Machapuchare",
+    "collection": "depth",
+    "tags": [],
+    "crop": {
+      "left": 0.0393,
+      "top": 0.3791,
+      "width": 0.68741,
+      "height": 0.58
+    },
+    "peak": 0.305,
+    "downloads": [
+      "https://upload.wikimedia.org/wikipedia/commons/6/68/Machapuchare_Himal-3797.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Machapuchare_Himal-3797.jpg/3840px-Machapuchare_Himal-3797.jpg"
+    ],
+    "credit": "Bijay Chaurasia (cropped)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Machapuchare_Himal-3797.jpg",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "depth-matterhorn",
+    "kind": "depth",
+    "name": "Matterhorn",
+    "collection": "depth",
+    "tags": [],
+    "crop": {
+      "left": 0.00666,
+      "top": 0.1963,
+      "width": 0.91267,
+      "height": 0.77
+    },
+    "peak": 0.31,
+    "downloads": [
+      "https://upload.wikimedia.org/wikipedia/commons/2/21/Matterhorn%2C_March_2019_%2801%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matterhorn%2C_March_2019_%2801%29.jpg/3840px-Matterhorn%2C_March_2019_%2801%29.jpg"
+    ],
+    "credit": "Liridon (cropped)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "depth-sossusvlei",
+    "kind": "depth",
+    "name": "Sossusvlei Dune",
+    "collection": "depth",
+    "tags": [],
+    "crop": {
+      "left": 0.03146,
+      "top": 0.0017,
+      "width": 0.92307,
+      "height": 0.93
+    },
+    "peak": 0.31,
+    "downloads": [
+      "https://upload.wikimedia.org/wikipedia/commons/2/2a/Duna_en_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_002.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Duna_en_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_002.jpg/3840px-Duna_en_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_002.jpg"
+    ],
+    "credit": "Diego Delso (cropped)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Duna_en_Sossusvlei,_Namibia,_2018-08-06,_DD_002.jpg",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "depth-batok",
+    "kind": "depth",
+    "name": "Mount Batok",
+    "collection": "depth",
+    "tags": [],
+    "crop": {
+      "left": 0.01534,
+      "top": 0.144,
+      "width": 0.94932,
+      "height": 0.8
+    },
+    "peak": 0.32,
+    "downloads": [
+      "https://upload.wikimedia.org/wikipedia/commons/e/ee/Batok%2C_view_from_Bromo_volcano%2C_Java%2C_Indonesia%2C_20220820_0539_9409.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Batok%2C_view_from_Bromo_volcano%2C_Java%2C_Indonesia%2C_20220820_0539_9409.jpg/3840px-Batok%2C_view_from_Bromo_volcano%2C_Java%2C_Indonesia%2C_20220820_0539_9409.jpg"
+    ],
+    "credit": "Jakub Hałun (cropped)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Batok,_view_from_Bromo_volcano,_Java,_Indonesia,_20220820_0539_9409.jpg",
+    "addedOn": "2026-12-31"
+  },
+  {
+    "id": "depth-morrao",
+    "kind": "depth",
+    "name": "Morrão",
+    "collection": "depth",
+    "tags": [],
+    "crop": {
+      "left": 0.07837,
+      "top": 0.142,
+      "width": 0.87326,
+      "height": 0.8
+    },
+    "peak": 0.31,
+    "downloads": [
+      "https://upload.wikimedia.org/wikipedia/commons/3/34/Morr%C3%A3o%2C_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Morr%C3%A3o%2C_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg/3840px-Morr%C3%A3o%2C_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg"
+    ],
+    "credit": "Jeilsonandrade, edited by Julian Herzog (cropped)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Morr%C3%A3o,_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg",
+    "addedOn": "2026-12-31"
+  },
+  {
     "id": "commons-79884745",
     "kind": "still",
     "name": "Mist in Thung Salaeng Luang",

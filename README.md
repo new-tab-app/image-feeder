@@ -57,7 +57,7 @@ Add an entry to `catalog/items.json`, check it, and open a pull request:
 | Field        | Meaning                                                                                                        |
 | ------------ | -------------------------------------------------------------------------------------------------------------- |
 | `id`         | Never changes once published: users' chosen wallpaper is saved by this id. Lowercase words joined by `-`.      |
-| `kind`       | `still` for now. `live` (short video loops) comes later.                                                       |
+| `kind`       | `still`, or `depth` (see below). `live` (short video loops) comes later.                                       |
 | `collection` | One of the ids in `collections.json`.                                                                          |
 | `tags`       | Up to 12 lowercase words (mood, time of day, season, colour). Used later to match pictures to the moment.      |
 | `downloads`  | Addresses to download from, tried in order. Put the full-size original first and a smaller copy as a fallback. |
@@ -77,6 +77,27 @@ npm run build            # builds everything into ./site (downloads every pictur
 
 `node src/build.mjs --only <id>` rebuilds one picture. Changing `RECIPE` in
 `src/process.mjs` rebuilds them all on the next run.
+
+## Depth pictures
+
+A `depth` picture lets the extension's clock stand behind a mountain or a dune.
+It is a separate entry in the `depth` collection, so the plain photo can stay in
+its own. Its id starts with `depth-` (the extension relies on this to pick white
+text), and it needs three more things:
+
+- `crop`: the part of the photo to use, as shares of its width and height
+  (`left`, `top`, `width`, `height`). It must be 16:9. Put the peak in the
+  middle, about 30% from the top, so it meets the clock.
+- `peak`: how far down the crop the peak is, from 0 to 1. The clock is placed
+  against it.
+- `catalog/masks/<id>.png`: the cutout, 2560×1440, white where the subject is
+  and black where the sky is.
+
+Choose subjects with a clear outline against the sky; trees, fur and grass
+don't cut out well. End `credit` with "(cropped)", since CC licenses ask for
+changes to be named. These entries also publish `files.foreground`,
+`files.foregroundMedium` and `peak`. Extensions that can't show depth pictures
+skip them.
 
 ## Published format (`catalog.json`, version 1)
 

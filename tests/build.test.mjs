@@ -201,6 +201,119 @@ describe("build", () => {
   })
 })
 
+describe("depth pictures", () => {
+  const crop = { left: 0.1, top: 0, width: 0.8, height: 0.9 }
+  const depth = (overrides = {}) =>
+    item("depth-hill", { kind: "depth", crop, peak: 0.5, ...overrides })
+
+  /** Blue sky over a red hill, meeting halfway down the crop */
+  async function photo() {
+    const hill = await sharp({
+      create: { width: 2400, height: 660, channels: 3, background: "#c00000" }
+    })
+      .png()
+      .toBuffer()
+    return sharp({
+      create: { width: 2400, height: 1200, channels: 3, background: "#4080ff" }
+    })
+      .composite([{ input: hill, left: 0, top: 540 }])
+      .png()
+      .toBuffer()
+  }
+
+  async function writeMask(top) {
+    await mkdir(join(dir, "catalog", "masks"), { recursive: true })
+    await sharp({
+      create: { width: 2560, height: 1440, channels: 3, background: "#000000" }
+    })
+      .composite([
+        {
+          input: {
+            create: {
+              width: 2560,
+              height: 1440 - top,
+              channels: 3,
+              background: "#ffffff"
+            }
+          },
+          left: 0,
+          top
+        }
+      ])
+      .png()
+      .toFile(join(dir, "catalog", "masks", "depth-hill.png"))
+  }
+
+  it("publishes the crop and a cutout that lines up with it", async () => {
+    await writeCatalog([depth()])
+    await writeMask(720)
+    const picture = await photo()
+    const { items } = await run(async () => picture)
+    expect(items[0]).toMatchObject({
+      kind: "depth",
+      width: 1920,
+      height: 1080,
+      peak: 0.5,
+      files: {
+        full: "images/depth-hill/full.webp",
+        foreground: "images/depth-hill/foreground.webp",
+        foregroundMedium: "images/depth-hill/foreground-medium.webp"
+      }
+    })
+    const { data, info } = await sharp(
+      join(dir, "site", items[0].files.foreground)
+    )
+      .raw()
+      .toBuffer({ resolveWithObject: true })
+    expect(info).toMatchObject({ width: 1920, height: 1080, channels: 4 })
+    const pixel = (y) => [
+      ...data.subarray((y * 1920 + 960) * 4, (y * 1920 + 960) * 4 + 4)
+    ]
+    expect(pixel(400)[3]).toBe(0)
+    expect(pixel(650)[3]).toBe(255)
+    expect(pixel(650)[0]).toBeGreaterThan(170)
+    // no sky colour is left on the edge of the cutout
+    for (let y = 530; y < 550; y += 1) {
+      const [, , blue, alpha] = pixel(y)
+      if (alpha > 20) expect(blue).toBeLessThan(40)
+    }
+    const medium = await sharp(
+      join(dir, "site", items[0].files.foregroundMedium)
+    ).metadata()
+    expect(medium).toMatchObject({ width: 1600, height: 900 })
+  })
+
+  it("is rebuilt when its cutout changes, and only then", async () => {
+    await writeCatalog([depth()])
+    await writeMask(720)
+    const picture = await photo()
+    let downloads = 0
+    const download = async () => {
+      downloads += 1
+      return picture
+    }
+    await run(download)
+    await run(download)
+    expect(downloads).toBe(1)
+    await writeMask(700)
+    await run(download)
+    expect(downloads).toBe(2)
+  })
+
+  it("needs a crop inside the picture, a peak and a cutout", async () => {
+    const text = checkCatalog({
+      collections,
+      items: [depth({ crop: { ...crop, left: 0.5 }, peak: 2 })]
+    }).join("\n")
+    expect(text).toMatch(/crop must be/)
+    expect(text).toMatch(/peak must be/)
+    await writeCatalog([depth()])
+    await expect(run(async () => photo())).rejects.toThrow(
+      /masks\/depth-hill.png is missing/
+    )
+  })
+})
+
 describe("createDownloader", () => {
   function response(status, { type = "image/jpeg", retryAfter } = {}) {
     const headers = new Headers({ "content-type": type })
