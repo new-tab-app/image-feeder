@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - "catalog/**"
+      - "models/**"
       - "src/**"
       - "package.json"
       - "package-lock.json"
