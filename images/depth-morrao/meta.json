@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/34/Morr%C3%A3o%2C_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Morr%C3%A3o%2C_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg/3840px-Morr%C3%A3o%2C_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg"
+  ],
+  "layers": "a1a4bcf9e30f34d9c1b56e6b07898c0182d14411c3966382310f183a9ad67c79",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/3/34/Morr%C3%A3o%2C_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#938c7c",
+  "luminance": 0.55
+}

@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/15/Earthset_%28art002e009288%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Earthset_%28art002e009288%29.jpg/1920px-Earthset_%28art002e009288%29.jpg"
+  ],
+  "layers": "1737a6b6037092cc96414a0d9941f8425ad3defeda289ed39284cd9a7af7c4f9",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/1/15/Earthset_%28art002e009288%29.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#1d1c1c",
+  "luminance": 0.11
+}

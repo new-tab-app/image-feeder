@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/a/a3/Chamaeleo_namaquensis_%28Namib-Naukluft%2C_2011%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Chamaeleo_namaquensis_%28Namib-Naukluft%2C_2011%29.jpg/1920px-Chamaeleo_namaquensis_%28Namib-Naukluft%2C_2011%29.jpg"
+  ],
+  "layers": "08a1168f5f0419c309823a18cd6cf1acc4e6a198d13bac058c54e72d69e7c89f",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Chamaeleo_namaquensis_%28Namib-Naukluft%2C_2011%29.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#9a9994",
+  "luminance": 0.6
+}

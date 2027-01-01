@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e0/Comet_C_2025_A6_Lemmon_and_Northen_lights_in_Maarja-Magdaleena.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Comet_C_2025_A6_Lemmon_and_Northen_lights_in_Maarja-Magdaleena.jpg/1920px-Comet_C_2025_A6_Lemmon_and_Northen_lights_in_Maarja-Magdaleena.jpg"
+  ],
+  "layers": "5d2c7d4868546fe0f7a64715d8bf4b8932e8900326395d4bf4b64a1830d9b1cd",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Comet_C_2025_A6_Lemmon_and_Northen_lights_in_Maarja-Magdaleena.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#3e453a",
+  "luminance": 0.27
+}

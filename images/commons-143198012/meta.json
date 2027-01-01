@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/1d/Snow-covered_Quebec_City_skyline_in_fog.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Snow-covered_Quebec_City_skyline_in_fog.jpg/1920px-Snow-covered_Quebec_City_skyline_in_fog.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Snow-covered_Quebec_City_skyline_in_fog.jpg",
+  "width": 2560,
+  "height": 1707,
+  "color": "#abb1ba",
+  "luminance": 0.69
+}

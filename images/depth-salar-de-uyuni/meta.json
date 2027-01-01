@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/64/Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG/1920px-Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG"
+  ],
+  "layers": "d592368656c3a990fc3f73ded287f8179d0d97e0c2d775c204a16cfa94fb0b61",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/6/64/Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG",
+  "width": 2560,
+  "height": 1440,
+  "color": "#a3a2a6",
+  "luminance": 0.64
+}

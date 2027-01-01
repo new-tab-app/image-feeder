@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/a/ac/Semuc_Champey%2C_Guatemala.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Semuc_Champey%2C_Guatemala.jpg/1920px-Semuc_Champey%2C_Guatemala.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Semuc_Champey%2C_Guatemala.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#4d6242",
+  "luminance": 0.37
+}

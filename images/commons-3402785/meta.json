@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/3c/Falkland_Islands_Penguins_49.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Falkland_Islands_Penguins_49.jpg/1920px-Falkland_Islands_Penguins_49.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Falkland_Islands_Penguins_49.jpg",
+  "width": 2048,
+  "height": 1361,
+  "color": "#697f7a",
+  "luminance": 0.48
+}

@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/35/Portrait_of_an_Indian_peafowl.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Portrait_of_an_Indian_peafowl.jpg/1920px-Portrait_of_an_Indian_peafowl.jpg"
+  ],
+  "layers": "3fd617df8a6073c39c821573c3b86aa69afa054a8c5255a07afa86c992e0a1aa",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/3/35/Portrait_of_an_Indian_peafowl.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#535f4b",
+  "luminance": 0.36
+}

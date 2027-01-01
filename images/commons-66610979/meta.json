@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e5/PIA17218_%E2%80%93_A_Farewell_to_Saturn%2C_Brightened_Version.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/PIA17218_%E2%80%93_A_Farewell_to_Saturn%2C_Brightened_Version.jpg/1920px-PIA17218_%E2%80%93_A_Farewell_to_Saturn%2C_Brightened_Version.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/e/e5/PIA17218_%E2%80%93_A_Farewell_to_Saturn%2C_Brightened_Version.jpg",
+  "width": 2560,
+  "height": 1067,
+  "color": "#0c0b08",
+  "luminance": 0.04
+}

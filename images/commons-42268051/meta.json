@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/3b/Good_Morning_From_the_International_Space_Station.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Good_Morning_From_the_International_Space_Station.jpg/3840px-Good_Morning_From_the_International_Space_Station.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Good_Morning_From_the_International_Space_Station.jpg",
+  "width": 2560,
+  "height": 1704,
+  "color": "#161210",
+  "luminance": 0.07
+}

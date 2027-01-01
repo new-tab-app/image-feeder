@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/d/dc/006_Wild_Baby_Alpine_Chamois_Creux_du_Van_and_Swiss_Alps_Sunset_colors_Photo_by_Giles_Laurent.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/006_Wild_Baby_Alpine_Chamois_Creux_du_Van_and_Swiss_Alps_Sunset_colors_Photo_by_Giles_Laurent.jpg/3840px-006_Wild_Baby_Alpine_Chamois_Creux_du_Van_and_Swiss_Alps_Sunset_colors_Photo_by_Giles_Laurent.jpg"
+  ],
+  "layers": "1a4463db3520040f6abddc87bace50a6cfb55dcd887aa542b8d555462aded615",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/d/dc/006_Wild_Baby_Alpine_Chamois_Creux_du_Van_and_Swiss_Alps_Sunset_colors_Photo_by_Giles_Laurent.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#a9a5b3",
+  "luminance": 0.65
+}

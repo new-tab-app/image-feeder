@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b3/Auroras_in_Estonia.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Auroras_in_Estonia.jpg/3840px-Auroras_in_Estonia.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Auroras_in_Estonia.jpg",
+  "width": 2560,
+  "height": 1703,
+  "color": "#243a3d",
+  "luminance": 0.23
+}

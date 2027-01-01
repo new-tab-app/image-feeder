@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b2/Iridiumi_satelliidi_s%C3%A4hvatus.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Iridiumi_satelliidi_s%C3%A4hvatus.jpg/3840px-Iridiumi_satelliidi_s%C3%A4hvatus.jpg"
+  ],
+  "layers": "0a9be777c18c2a9c3fdd68c88d40218f9bf7ecf77508a16a3d58e58aba5013dd",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Iridiumi_satelliidi_s%C3%A4hvatus.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#3c5e7f",
+  "luminance": 0.37
+}

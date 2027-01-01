@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/3f/Salzburg_Altstadt_Panorama_20240728_Gold_P.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Salzburg_Altstadt_Panorama_20240728_Gold_P.jpg/1920px-Salzburg_Altstadt_Panorama_20240728_Gold_P.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Salzburg_Altstadt_Panorama_20240728_Gold_P.jpg",
+  "width": 2560,
+  "height": 1303,
+  "color": "#758289",
+  "luminance": 0.5
+}

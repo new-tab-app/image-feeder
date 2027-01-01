@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/Riyadh_Skyline.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1920px-Riyadh_Skyline.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/2/20/Riyadh_Skyline.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#67596d",
+  "luminance": 0.38
+}

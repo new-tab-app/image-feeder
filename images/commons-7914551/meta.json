@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/16/Lagoon_Nebula_%28ESO%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Lagoon_Nebula_%28ESO%29.jpg/1920px-Lagoon_Nebula_%28ESO%29.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/1/16/Lagoon_Nebula_%28ESO%29.jpg",
+  "width": 2560,
+  "height": 1714,
+  "color": "#56393b",
+  "luminance": 0.26
+}

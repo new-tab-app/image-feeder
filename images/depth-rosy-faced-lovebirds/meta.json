@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/61/087_Rosy-faced_lovebird_couple_cuddling_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/087_Rosy-faced_lovebird_couple_cuddling_in_Damaraland_Photo_by_Giles_Laurent.jpg/1920px-087_Rosy-faced_lovebird_couple_cuddling_in_Damaraland_Photo_by_Giles_Laurent.jpg"
+  ],
+  "layers": "415c22b186babf4333ab5d93996909864f7a8d77001039bd8beecb28550f1183",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/6/61/087_Rosy-faced_lovebird_couple_cuddling_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#9a8b69",
+  "luminance": 0.55
+}

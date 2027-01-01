@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b4/Golden_hour_at_bekol_savannah.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Golden_hour_at_bekol_savannah.jpg/1920px-Golden_hour_at_bekol_savannah.jpg"
+  ],
+  "layers": "a021715a577aaead47a6381fa9fd489c445145e538b1133f5d0aa6a719b41968",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Golden_hour_at_bekol_savannah.jpg",
+  "width": 2200,
+  "height": 1238,
+  "color": "#928774",
+  "luminance": 0.53
+}

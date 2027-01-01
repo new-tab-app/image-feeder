@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/8e/Llyn_Ogwen_Milky_Way.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Llyn_Ogwen_Milky_Way.jpg/1920px-Llyn_Ogwen_Milky_Way.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Llyn_Ogwen_Milky_Way.jpg",
+  "width": 2560,
+  "height": 1404,
+  "color": "#56504a",
+  "luminance": 0.32
+}

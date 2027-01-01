@@ -1,0 +1,3918 @@
+{
+  "version": 1,
+  "generatedAt": "2027-01-01T02:40:54.226Z",
+  "collections": [
+    {
+      "id": "depth",
+      "name": "Depth scenes"
+    },
+    {
+      "id": "landscape",
+      "name": "Landscapes"
+    },
+    {
+      "id": "city",
+      "name": "Cityscapes"
+    },
+    {
+      "id": "space",
+      "name": "Space"
+    },
+    {
+      "id": "wildlife",
+      "name": "Wildlife"
+    },
+    {
+      "id": "botanical",
+      "name": "Botanicals"
+    }
+  ],
+  "items": [
+    {
+      "id": "depth-machapuchare",
+      "kind": "depth",
+      "name": "Machapuchare",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#696660",
+      "luminance": 0.4,
+      "files": {
+        "thumb": "images/depth-machapuchare/thumb.webp",
+        "medium": "images/depth-machapuchare/medium.webp",
+        "full": "images/depth-machapuchare/full.webp",
+        "foreground": "images/depth-machapuchare/foreground.webp",
+        "foregroundMedium": "images/depth-machapuchare/foreground-medium.webp"
+      },
+      "peak": 0.305,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Machapuchare_Himal-3797.jpg",
+        "credit": "Bijay Chaurasia (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-matterhorn",
+      "kind": "depth",
+      "name": "Matterhorn",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#7c90b0",
+      "luminance": 0.56,
+      "files": {
+        "thumb": "images/depth-matterhorn/thumb.webp",
+        "medium": "images/depth-matterhorn/medium.webp",
+        "full": "images/depth-matterhorn/full.webp",
+        "foreground": "images/depth-matterhorn/foreground.webp",
+        "foregroundMedium": "images/depth-matterhorn/foreground-medium.webp"
+      },
+      "peak": 0.31,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+        "credit": "Liridon (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-sossusvlei",
+      "kind": "depth",
+      "name": "Sossusvlei Dune",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#8f8c8a",
+      "luminance": 0.56,
+      "files": {
+        "thumb": "images/depth-sossusvlei/thumb.webp",
+        "medium": "images/depth-sossusvlei/medium.webp",
+        "full": "images/depth-sossusvlei/full.webp",
+        "foreground": "images/depth-sossusvlei/foreground.webp",
+        "foregroundMedium": "images/depth-sossusvlei/foreground-medium.webp"
+      },
+      "peak": 0.31,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Duna_en_Sossusvlei,_Namibia,_2018-08-06,_DD_002.jpg",
+        "credit": "Diego Delso (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-batok",
+      "kind": "depth",
+      "name": "Mount Batok",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#7c6e6a",
+      "luminance": 0.44,
+      "files": {
+        "thumb": "images/depth-batok/thumb.webp",
+        "medium": "images/depth-batok/medium.webp",
+        "full": "images/depth-batok/full.webp",
+        "foreground": "images/depth-batok/foreground.webp",
+        "foregroundMedium": "images/depth-batok/foreground-medium.webp"
+      },
+      "peak": 0.32,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Batok,_view_from_Bromo_volcano,_Java,_Indonesia,_20220820_0539_9409.jpg",
+        "credit": "Jakub Hałun (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-morrao",
+      "kind": "depth",
+      "name": "Morrão",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#938c7c",
+      "luminance": 0.55,
+      "files": {
+        "thumb": "images/depth-morrao/thumb.webp",
+        "medium": "images/depth-morrao/medium.webp",
+        "full": "images/depth-morrao/full.webp",
+        "foreground": "images/depth-morrao/foreground.webp",
+        "foregroundMedium": "images/depth-morrao/foreground-medium.webp"
+      },
+      "peak": 0.31,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Morr%C3%A3o,_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg",
+        "credit": "Jeilsonandrade, edited by Julian Herzog (cropped)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-phang-nga-bay",
+      "kind": "depth",
+      "name": "Phang Nga Bay",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#717f7e",
+      "luminance": 0.49,
+      "files": {
+        "thumb": "images/depth-phang-nga-bay/thumb.webp",
+        "medium": "images/depth-phang-nga-bay/medium.webp",
+        "full": "images/depth-phang-nga-bay/full.webp",
+        "foreground": "images/depth-phang-nga-bay/foreground.webp",
+        "foregroundMedium": "images/depth-phang-nga-bay/foreground-medium.webp"
+      },
+      "peak": 0.326,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Isla_Tapu,_Phuket,_Tailandia,_2013-08-20,_DD_36.JPG",
+        "credit": "Diego Delso (cropped)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-the-acropolis-from-philopappos",
+      "kind": "depth",
+      "name": "The Acropolis from Philopappos",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#858a82",
+      "luminance": 0.54,
+      "files": {
+        "thumb": "images/depth-the-acropolis-from-philopappos/thumb.webp",
+        "medium": "images/depth-the-acropolis-from-philopappos/medium.webp",
+        "full": "images/depth-the-acropolis-from-philopappos/full.webp",
+        "foreground": "images/depth-the-acropolis-from-philopappos/foreground.webp",
+        "foregroundMedium": "images/depth-the-acropolis-from-philopappos/foreground-medium.webp"
+      },
+      "peak": 0.328,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg",
+        "credit": "A.Savin (cropped)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-burrowing-owl",
+      "kind": "depth",
+      "name": "Burrowing Owl",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#98b6d6",
+      "luminance": 0.7,
+      "files": {
+        "thumb": "images/depth-burrowing-owl/thumb.webp",
+        "medium": "images/depth-burrowing-owl/medium.webp",
+        "full": "images/depth-burrowing-owl/full.webp",
+        "foreground": "images/depth-burrowing-owl/foreground.webp",
+        "foregroundMedium": "images/depth-burrowing-owl/foreground-medium.webp"
+      },
+      "peak": 0.29,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Southern_burrowing_owl_(Athene_cunicularia_cunicularia)_Colonia.jpg",
+        "credit": "Charles J. Sharp (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-red-panda",
+      "kind": "depth",
+      "name": "Red Panda",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#78776c",
+      "luminance": 0.47,
+      "files": {
+        "thumb": "images/depth-red-panda/thumb.webp",
+        "medium": "images/depth-red-panda/medium.webp",
+        "full": "images/depth-red-panda/full.webp",
+        "foreground": "images/depth-red-panda/foreground.webp",
+        "foregroundMedium": "images/depth-red-panda/foreground-medium.webp"
+      },
+      "peak": 0.278,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+        "credit": "Mathias Appel (cropped)",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-earthset",
+      "kind": "depth",
+      "name": "Earthset",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#1d1c1c",
+      "luminance": 0.11,
+      "files": {
+        "thumb": "images/depth-earthset/thumb.webp",
+        "medium": "images/depth-earthset/medium.webp",
+        "full": "images/depth-earthset/full.webp",
+        "foreground": "images/depth-earthset/foreground.webp",
+        "foregroundMedium": "images/depth-earthset/foreground-medium.webp"
+      },
+      "peak": 0.369,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Earthset_(art002e009288).jpg",
+        "credit": "NASA (cropped)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-mount-fuji-at-sunset",
+      "kind": "depth",
+      "name": "Mount Fuji at Sunset",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#9199a9",
+      "luminance": 0.6,
+      "files": {
+        "thumb": "images/depth-mount-fuji-at-sunset/thumb.webp",
+        "medium": "images/depth-mount-fuji-at-sunset/medium.webp",
+        "full": "images/depth-mount-fuji-at-sunset/full.webp",
+        "foreground": "images/depth-mount-fuji-at-sunset/foreground.webp",
+        "foregroundMedium": "images/depth-mount-fuji-at-sunset/foreground-medium.webp"
+      },
+      "peak": 0.36,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg",
+        "credit": "Romain Guy (cropped)",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-three-giraffes",
+      "kind": "depth",
+      "name": "Three Giraffes",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#a6b1b8",
+      "luminance": 0.69,
+      "files": {
+        "thumb": "images/depth-three-giraffes/thumb.webp",
+        "medium": "images/depth-three-giraffes/medium.webp",
+        "full": "images/depth-three-giraffes/full.webp",
+        "foreground": "images/depth-three-giraffes/foreground.webp",
+        "foregroundMedium": "images/depth-three-giraffes/foreground-medium.webp"
+      },
+      "peak": 0.326,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg",
+        "credit": "Byrdyak (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-indian-peafowl",
+      "kind": "depth",
+      "name": "Indian Peafowl",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#535f4b",
+      "luminance": 0.36,
+      "files": {
+        "thumb": "images/depth-indian-peafowl/thumb.webp",
+        "medium": "images/depth-indian-peafowl/medium.webp",
+        "full": "images/depth-indian-peafowl/full.webp",
+        "foreground": "images/depth-indian-peafowl/foreground.webp",
+        "foregroundMedium": "images/depth-indian-peafowl/foreground-medium.webp"
+      },
+      "peak": 0.321,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_an_Indian_peafowl.jpg",
+        "credit": "Clément Bardot (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-comet-and-northern-lights",
+      "kind": "depth",
+      "name": "Comet and Northern Lights",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#3e453a",
+      "luminance": 0.27,
+      "files": {
+        "thumb": "images/depth-comet-and-northern-lights/thumb.webp",
+        "medium": "images/depth-comet-and-northern-lights/medium.webp",
+        "full": "images/depth-comet-and-northern-lights/full.webp",
+        "foreground": "images/depth-comet-and-northern-lights/foreground.webp",
+        "foregroundMedium": "images/depth-comet-and-northern-lights/foreground-medium.webp"
+      },
+      "peak": 0.4,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Comet_C_2025_A6_Lemmon_and_Northen_lights_in_Maarja-Magdaleena.jpg",
+        "credit": "FoxBill (cropped)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-salar-de-uyuni",
+      "kind": "depth",
+      "name": "Salar de Uyuni",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#a3a2a6",
+      "luminance": 0.64,
+      "files": {
+        "thumb": "images/depth-salar-de-uyuni/thumb.webp",
+        "medium": "images/depth-salar-de-uyuni/medium.webp",
+        "full": "images/depth-salar-de-uyuni/full.webp",
+        "foreground": "images/depth-salar-de-uyuni/foreground.webp",
+        "foregroundMedium": "images/depth-salar-de-uyuni/foreground-medium.webp"
+      },
+      "peak": 0.359,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_10-12_HDR.JPG",
+        "credit": "Diego Delso (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-ile-de-la-cite-at-dusk",
+      "kind": "depth",
+      "name": "Île de la Cité at Dusk",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#4b6171",
+      "luminance": 0.38,
+      "files": {
+        "thumb": "images/depth-ile-de-la-cite-at-dusk/thumb.webp",
+        "medium": "images/depth-ile-de-la-cite-at-dusk/medium.webp",
+        "full": "images/depth-ile-de-la-cite-at-dusk/full.webp",
+        "foreground": "images/depth-ile-de-la-cite-at-dusk/foreground.webp",
+        "foregroundMedium": "images/depth-ile-de-la-cite-at-dusk/foreground-medium.webp"
+      },
+      "peak": 0.36,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_and_%C3%8Ele_de_la_Cit%C3%A9_at_dusk_140516_1.jpg",
+        "credit": "DXR (cropped)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-harbor-seal-in-iceland",
+      "kind": "depth",
+      "name": "Harbor Seal in Iceland",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#9ab8d4",
+      "luminance": 0.71,
+      "files": {
+        "thumb": "images/depth-harbor-seal-in-iceland/thumb.webp",
+        "medium": "images/depth-harbor-seal-in-iceland/medium.webp",
+        "full": "images/depth-harbor-seal-in-iceland/full.webp",
+        "foreground": "images/depth-harbor-seal-in-iceland/foreground.webp",
+        "foregroundMedium": "images/depth-harbor-seal-in-iceland/foreground-medium.webp"
+      },
+      "peak": 0.381,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:021_Wild_smiling_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_(Iceland)_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-lake-assale",
+      "kind": "depth",
+      "name": "Lake Assale",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#6e5c8f",
+      "luminance": 0.39,
+      "files": {
+        "thumb": "images/depth-lake-assale/thumb.webp",
+        "medium": "images/depth-lake-assale/medium.webp",
+        "full": "images/depth-lake-assale/full.webp",
+        "foreground": "images/depth-lake-assale/foreground.webp",
+        "foregroundMedium": "images/depth-lake-assale/foreground-medium.webp"
+      },
+      "peak": 0.334,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Ethiopia_-_Lake_Assale.jpg",
+        "credit": "Thomas Fuhrmann (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-sea-otter",
+      "kind": "depth",
+      "name": "Sea Otter",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#a09998",
+      "luminance": 0.61,
+      "files": {
+        "thumb": "images/depth-sea-otter/thumb.webp",
+        "medium": "images/depth-sea-otter/medium.webp",
+        "full": "images/depth-sea-otter/full.webp",
+        "foreground": "images/depth-sea-otter/foreground.webp",
+        "foregroundMedium": "images/depth-sea-otter/foreground-medium.webp"
+      },
+      "peak": 0.288,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Sea-otter-morro-bay_13.jpg",
+        "credit": "Mike Baird from Morro Bay, USA ( bairdphotos.com ) (cropped)",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-solar-eclipse-from-artemis-ii",
+      "kind": "depth",
+      "name": "Solar Eclipse from Artemis II",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#1e1d1f",
+      "luminance": 0.11,
+      "files": {
+        "thumb": "images/depth-solar-eclipse-from-artemis-ii/thumb.webp",
+        "medium": "images/depth-solar-eclipse-from-artemis-ii/medium.webp",
+        "full": "images/depth-solar-eclipse-from-artemis-ii/full.webp",
+        "foreground": "images/depth-solar-eclipse-from-artemis-ii/foreground.webp",
+        "foregroundMedium": "images/depth-solar-eclipse-from-artemis-ii/foreground-medium.webp"
+      },
+      "peak": 0.33,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg",
+        "credit": "NASA (cropped)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-winter-in-burabay",
+      "kind": "depth",
+      "name": "Winter in Burabay",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#7388a2",
+      "luminance": 0.52,
+      "files": {
+        "thumb": "images/depth-winter-in-burabay/thumb.webp",
+        "medium": "images/depth-winter-in-burabay/medium.webp",
+        "full": "images/depth-winter-in-burabay/full.webp",
+        "foreground": "images/depth-winter-in-burabay/foreground.webp",
+        "foregroundMedium": "images/depth-winter-in-burabay/foreground-medium.webp"
+      },
+      "peak": 0.28,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Burabay_winter.jpg",
+        "credit": "Казбеков Нуржан Есенгельдиевич (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-rosy-faced-lovebirds",
+      "kind": "depth",
+      "name": "Rosy-faced Lovebirds",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#9a8b69",
+      "luminance": 0.55,
+      "files": {
+        "thumb": "images/depth-rosy-faced-lovebirds/thumb.webp",
+        "medium": "images/depth-rosy-faced-lovebirds/medium.webp",
+        "full": "images/depth-rosy-faced-lovebirds/full.webp",
+        "foreground": "images/depth-rosy-faced-lovebirds/foreground.webp",
+        "foregroundMedium": "images/depth-rosy-faced-lovebirds/foreground-medium.webp"
+      },
+      "peak": 0.224,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:087_Rosy-faced_lovebird_couple_cuddling_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-prague-at-dawn",
+      "kind": "depth",
+      "name": "Prague at Dawn",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#4a3833",
+      "luminance": 0.24,
+      "files": {
+        "thumb": "images/depth-prague-at-dawn/thumb.webp",
+        "medium": "images/depth-prague-at-dawn/medium.webp",
+        "full": "images/depth-prague-at-dawn/full.webp",
+        "foreground": "images/depth-prague-at-dawn/foreground.webp",
+        "foregroundMedium": "images/depth-prague-at-dawn/foreground-medium.webp"
+      },
+      "peak": 0.285,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Prague_skyline_at_dawn.jpg",
+        "credit": "Petar Milošević (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-golden-savanna",
+      "kind": "depth",
+      "name": "Golden Savanna",
+      "collection": "depth",
+      "tags": [],
+      "width": 2200,
+      "height": 1238,
+      "color": "#928774",
+      "luminance": 0.53,
+      "files": {
+        "thumb": "images/depth-golden-savanna/thumb.webp",
+        "medium": "images/depth-golden-savanna/medium.webp",
+        "full": "images/depth-golden-savanna/full.webp",
+        "foreground": "images/depth-golden-savanna/foreground.webp",
+        "foregroundMedium": "images/depth-golden-savanna/foreground-medium.webp"
+      },
+      "peak": 0.328,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_hour_at_bekol_savannah.jpg",
+        "credit": "Candra Firmansyah (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-namaqua-chameleon",
+      "kind": "depth",
+      "name": "Namaqua Chameleon",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#9a9994",
+      "luminance": 0.6,
+      "files": {
+        "thumb": "images/depth-namaqua-chameleon/thumb.webp",
+        "medium": "images/depth-namaqua-chameleon/medium.webp",
+        "full": "images/depth-namaqua-chameleon/full.webp",
+        "foreground": "images/depth-namaqua-chameleon/foreground.webp",
+        "foregroundMedium": "images/depth-namaqua-chameleon/foreground-medium.webp"
+      },
+      "peak": 0.362,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Chamaeleo_namaquensis_(Namib-Naukluft,_2011).jpg",
+        "credit": "Yathin S Krishnappa (cropped)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-milky-way-over-the-altiplano",
+      "kind": "depth",
+      "name": "Milky Way over the Altiplano",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#46354b",
+      "luminance": 0.24,
+      "files": {
+        "thumb": "images/depth-milky-way-over-the-altiplano/thumb.webp",
+        "medium": "images/depth-milky-way-over-the-altiplano/medium.webp",
+        "full": "images/depth-milky-way-over-the-altiplano/full.webp",
+        "foreground": "images/depth-milky-way-over-the-altiplano/foreground.webp",
+        "foregroundMedium": "images/depth-milky-way-over-the-altiplano/foreground-medium.webp"
+      },
+      "peak": 0.421,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Milky_way_seen_from_bolivian_high_altiplano_03.jpg",
+        "credit": "Thomas Fuhrmann (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-purple-coneflower",
+      "kind": "depth",
+      "name": "Purple Coneflower",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#7b725f",
+      "luminance": 0.45,
+      "files": {
+        "thumb": "images/depth-purple-coneflower/thumb.webp",
+        "medium": "images/depth-purple-coneflower/medium.webp",
+        "full": "images/depth-purple-coneflower/full.webp",
+        "foreground": "images/depth-purple-coneflower/foreground.webp",
+        "foregroundMedium": "images/depth-purple-coneflower/foreground-medium.webp"
+      },
+      "peak": 0.332,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Echinacea_purpurea,_Jard%C3%ADn_Bot%C3%A1nico,_M%C3%BAnich,_Alemania,_2013-09-08,_DD_01.jpg",
+        "credit": "Diego Delso (cropped)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-jokulsarlon-iceberg",
+      "kind": "depth",
+      "name": "Jökulsárlón Iceberg",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#abb5b5",
+      "luminance": 0.7,
+      "files": {
+        "thumb": "images/depth-jokulsarlon-iceberg/thumb.webp",
+        "medium": "images/depth-jokulsarlon-iceberg/medium.webp",
+        "full": "images/depth-jokulsarlon-iceberg/full.webp",
+        "foreground": "images/depth-jokulsarlon-iceberg/foreground.webp",
+        "foregroundMedium": "images/depth-jokulsarlon-iceberg/foreground-medium.webp"
+      },
+      "peak": 0.309,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_glacier_lagoon,_Iceland,_20240718_1543_2199.jpg",
+        "credit": "Jakub Hałun (cropped)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-cheetah-cub",
+      "kind": "depth",
+      "name": "Cheetah Cub",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#7b714f",
+      "luminance": 0.44,
+      "files": {
+        "thumb": "images/depth-cheetah-cub/thumb.webp",
+        "medium": "images/depth-cheetah-cub/medium.webp",
+        "full": "images/depth-cheetah-cub/full.webp",
+        "foreground": "images/depth-cheetah-cub/foreground.webp",
+        "foregroundMedium": "images/depth-cheetah-cub/foreground-medium.webp"
+      },
+      "peak": 0.262,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_cub.jpg",
+        "credit": "Charles J. Sharp (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-morning-in-venice",
+      "kind": "depth",
+      "name": "Morning in Venice",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#885b3d",
+      "luminance": 0.39,
+      "files": {
+        "thumb": "images/depth-morning-in-venice/thumb.webp",
+        "medium": "images/depth-morning-in-venice/medium.webp",
+        "full": "images/depth-morning-in-venice/full.webp",
+        "foreground": "images/depth-morning-in-venice/foreground.webp",
+        "foregroundMedium": "images/depth-morning-in-venice/foreground-medium.webp"
+      },
+      "peak": 0.375,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Venezia_-_Punta_della_Dogana_-_2024-09-24_07-52-02_001.jpg",
+        "credit": "Matteo Pappadopoli (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-saturn-eclipse",
+      "kind": "depth",
+      "name": "Saturn Eclipse",
+      "collection": "depth",
+      "tags": [],
+      "width": 2212,
+      "height": 1244,
+      "color": "#0e0d0f",
+      "luminance": 0.05,
+      "files": {
+        "thumb": "images/depth-saturn-eclipse/thumb.webp",
+        "medium": "images/depth-saturn-eclipse/medium.webp",
+        "full": "images/depth-saturn-eclipse/full.webp",
+        "foreground": "images/depth-saturn-eclipse/foreground.webp",
+        "foregroundMedium": "images/depth-saturn-eclipse/foreground-medium.webp"
+      },
+      "peak": 0.342,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Saturn_eclipse.jpg",
+        "credit": "NASA/JPL/Space Science Institute (cropped)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-vervain-hummingbird",
+      "kind": "depth",
+      "name": "Vervain Hummingbird",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#516243",
+      "luminance": 0.36,
+      "files": {
+        "thumb": "images/depth-vervain-hummingbird/thumb.webp",
+        "medium": "images/depth-vervain-hummingbird/medium.webp",
+        "full": "images/depth-vervain-hummingbird/full.webp",
+        "foreground": "images/depth-vervain-hummingbird/foreground.webp",
+        "foregroundMedium": "images/depth-vervain-hummingbird/foreground-medium.webp"
+      },
+      "peak": 0.33,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Vervain_hummingbird_(Mellisuga_minima).jpg",
+        "credit": "Charles J. Sharp (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-salzburg-old-town",
+      "kind": "depth",
+      "name": "Salzburg Old Town",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#77858d",
+      "luminance": 0.51,
+      "files": {
+        "thumb": "images/depth-salzburg-old-town/thumb.webp",
+        "medium": "images/depth-salzburg-old-town/medium.webp",
+        "full": "images/depth-salzburg-old-town/full.webp",
+        "foreground": "images/depth-salzburg-old-town/foreground.webp",
+        "foregroundMedium": "images/depth-salzburg-old-town/foreground-medium.webp"
+      },
+      "peak": 0.357,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Salzburg_Altstadt_Panorama_20240728_Gold_P.jpg",
+        "credit": "Uoaei1 (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-young-chamois-in-snow",
+      "kind": "depth",
+      "name": "Young Chamois in Snow",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#a9a5b3",
+      "luminance": 0.65,
+      "files": {
+        "thumb": "images/depth-young-chamois-in-snow/thumb.webp",
+        "medium": "images/depth-young-chamois-in-snow/medium.webp",
+        "full": "images/depth-young-chamois-in-snow/full.webp",
+        "foreground": "images/depth-young-chamois-in-snow/foreground.webp",
+        "foregroundMedium": "images/depth-young-chamois-in-snow/foreground-medium.webp"
+      },
+      "peak": 0.287,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:006_Wild_Baby_Alpine_Chamois_Creux_du_Van_and_Swiss_Alps_Sunset_colors_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-aurora-over-an-igloo",
+      "kind": "depth",
+      "name": "Aurora over an Igloo",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#414751",
+      "luminance": 0.28,
+      "files": {
+        "thumb": "images/depth-aurora-over-an-igloo/thumb.webp",
+        "medium": "images/depth-aurora-over-an-igloo/medium.webp",
+        "full": "images/depth-aurora-over-an-igloo/full.webp",
+        "foreground": "images/depth-aurora-over-an-igloo/foreground.webp",
+        "foregroundMedium": "images/depth-aurora-over-an-igloo/foreground-medium.webp"
+      },
+      "peak": 0.408,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Aurora_australis_dancing_over_an_LED_illuminated_igloo.jpg",
+        "credit": "Ross Burgener (cropped)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-oak-under-the-stars",
+      "kind": "depth",
+      "name": "Oak under the Stars",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#3c5e7f",
+      "luminance": 0.37,
+      "files": {
+        "thumb": "images/depth-oak-under-the-stars/thumb.webp",
+        "medium": "images/depth-oak-under-the-stars/medium.webp",
+        "full": "images/depth-oak-under-the-stars/full.webp",
+        "foreground": "images/depth-oak-under-the-stars/foreground.webp",
+        "foregroundMedium": "images/depth-oak-under-the-stars/foreground-medium.webp"
+      },
+      "peak": 0.376,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Iridiumi_satelliidi_s%C3%A4hvatus.jpg",
+        "credit": "Martin Mark (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-falkland-penguins",
+      "kind": "depth",
+      "name": "Falkland Penguins",
+      "collection": "depth",
+      "tags": [],
+      "width": 1925,
+      "height": 1083,
+      "color": "#677d83",
+      "luminance": 0.48,
+      "files": {
+        "thumb": "images/depth-falkland-penguins/thumb.webp",
+        "medium": "images/depth-falkland-penguins/medium.webp",
+        "full": "images/depth-falkland-penguins/full.webp",
+        "foreground": "images/depth-falkland-penguins/foreground.webp",
+        "foregroundMedium": "images/depth-falkland-penguins/foreground-medium.webp"
+      },
+      "peak": 0.339,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Falkland_Islands_Penguins_49.jpg",
+        "credit": "Ben Tubby (cropped)",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "depth-narcissus-in-nagai-park",
+      "kind": "depth",
+      "name": "Narcissus in Nagai Park",
+      "collection": "depth",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#484e4d",
+      "luminance": 0.3,
+      "files": {
+        "thumb": "images/depth-narcissus-in-nagai-park/thumb.webp",
+        "medium": "images/depth-narcissus-in-nagai-park/medium.webp",
+        "full": "images/depth-narcissus-in-nagai-park/full.webp",
+        "foreground": "images/depth-narcissus-in-nagai-park/foreground.webp",
+        "foregroundMedium": "images/depth-narcissus-in-nagai-park/foreground-medium.webp"
+      },
+      "peak": 0.215,
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Flower_of_Narcissus_tazetta_at_Nagai_Park,_January_2024_-_1393.jpg",
+        "credit": "Laitche (cropped)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-79884745",
+      "kind": "still",
+      "name": "Mist in Thung Salaeng Luang",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1709,
+      "color": "#5f656d",
+      "luminance": 0.39,
+      "files": {
+        "thumb": "images/commons-79884745/thumb.webp",
+        "medium": "images/commons-79884745/medium.webp",
+        "full": "images/commons-79884745/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Foggy_day_Thung_Salaeng_Luang.jpg",
+        "credit": "BerryJ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-75212120",
+      "kind": "still",
+      "name": "Moonlight in the Sahara",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1709,
+      "color": "#563c3e",
+      "luminance": 0.27,
+      "files": {
+        "thumb": "images/commons-75212120/thumb.webp",
+        "medium": "images/commons-75212120/medium.webp",
+        "full": "images/commons-75212120/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Moonlight_in_the_Sahara.jpg",
+        "credit": "Sergey Pesterev",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-121268751",
+      "kind": "still",
+      "name": "Múlafossur Falls",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#788072",
+      "luminance": 0.49,
+      "files": {
+        "thumb": "images/commons-121268751/thumb.webp",
+        "medium": "images/commons-121268751/medium.webp",
+        "full": "images/commons-121268751/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%BAlafossur2.jpg",
+        "credit": "Ekrem Canli",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-47617647",
+      "kind": "still",
+      "name": "Salar de Uyuni",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#a4a4aa",
+      "luminance": 0.64,
+      "files": {
+        "thumb": "images/commons-47617647/thumb.webp",
+        "medium": "images/commons-47617647/medium.webp",
+        "full": "images/commons-47617647/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_10-12_HDR.JPG",
+        "credit": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-168125190",
+      "kind": "still",
+      "name": "Glacier Valley",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#69757a",
+      "luminance": 0.45,
+      "files": {
+        "thumb": "images/commons-168125190/thumb.webp",
+        "medium": "images/commons-168125190/medium.webp",
+        "full": "images/commons-168125190/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Glacier_valley_in_Khan_Tengri_Nature_Park,_Tien_Shan.jpg",
+        "credit": "Maryliflower",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-58558810",
+      "kind": "still",
+      "name": "Amazon Dawn",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1491,
+      "color": "#864e1d",
+      "luminance": 0.37,
+      "files": {
+        "thumb": "images/commons-58558810/thumb.webp",
+        "medium": "images/commons-58558810/medium.webp",
+        "full": "images/commons-58558810/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg",
+        "credit": "RodrigoErse",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-24507732",
+      "kind": "still",
+      "name": "Namib Dunes",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1164,
+      "color": "#9e4f3c",
+      "luminance": 0.41,
+      "files": {
+        "thumb": "images/commons-24507732/thumb.webp",
+        "medium": "images/commons-24507732/medium.webp",
+        "full": "images/commons-24507732/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Namib-Naukluft_Sand_Dunes_(2011).jpg",
+        "credit": "Yathin S Krishnappa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-50820305",
+      "kind": "still",
+      "name": "Lake Grdzeli",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1443,
+      "color": "#7f8a89",
+      "luminance": 0.54,
+      "files": {
+        "thumb": "images/commons-50820305/thumb.webp",
+        "medium": "images/commons-50820305/medium.webp",
+        "full": "images/commons-50820305/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Grdzeli,_Lagodekhi_Protected_Area,_Georgia_02.jpg",
+        "credit": "Giorgi Balakhadze",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-175733659",
+      "kind": "still",
+      "name": "Glaciers of Khumbu",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1280,
+      "color": "#5d667b",
+      "luminance": 0.4,
+      "files": {
+        "thumb": "images/commons-175733659/thumb.webp",
+        "medium": "images/commons-175733659/medium.webp",
+        "full": "images/commons-175733659/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Peaks_of_Khumbu,_Ngozumpa_Glacier_and_Gokyo_Lakes_(crop).jpg",
+        "credit": "Original: Megaurab09 Derivative work: UnpetitproleX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-30037486",
+      "kind": "still",
+      "name": "Phang Nga Bay",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1683,
+      "color": "#748783",
+      "luminance": 0.51,
+      "files": {
+        "thumb": "images/commons-30037486/thumb.webp",
+        "medium": "images/commons-30037486/medium.webp",
+        "full": "images/commons-30037486/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Isla_Tapu,_Phuket,_Tailandia,_2013-08-20,_DD_36.JPG",
+        "credit": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-60336752",
+      "kind": "still",
+      "name": "Beech and Ferns",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#3f6130",
+      "luminance": 0.34,
+      "files": {
+        "thumb": "images/commons-60336752/thumb.webp",
+        "medium": "images/commons-60336752/medium.webp",
+        "full": "images/commons-60336752/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg",
+        "credit": "W.carter",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-59926988",
+      "kind": "still",
+      "name": "Golden Savanna",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2500,
+      "height": 1667,
+      "color": "#847a6c",
+      "luminance": 0.49,
+      "files": {
+        "thumb": "images/commons-59926988/thumb.webp",
+        "medium": "images/commons-59926988/medium.webp",
+        "full": "images/commons-59926988/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_hour_at_bekol_savannah.jpg",
+        "credit": "Candra Firmansyah",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-36499385",
+      "kind": "still",
+      "name": "Gjipe Beach",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2304,
+      "height": 1536,
+      "color": "#727f70",
+      "luminance": 0.49,
+      "files": {
+        "thumb": "images/commons-36499385/thumb.webp",
+        "medium": "images/commons-36499385/medium.webp",
+        "full": "images/commons-36499385/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Gjipe_beach,_Albania.JPG",
+        "credit": "Pudelek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-180973218",
+      "kind": "still",
+      "name": "La Digue at Sunset",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1708,
+      "color": "#796864",
+      "luminance": 0.42,
+      "files": {
+        "thumb": "images/commons-180973218/thumb.webp",
+        "medium": "images/commons-180973218/medium.webp",
+        "full": "images/commons-180973218/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:198_Granite_rock_in_La_Digue_Island_at_sunset_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-32571048",
+      "kind": "still",
+      "name": "Semuc Champey",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#4d6242",
+      "luminance": 0.37,
+      "files": {
+        "thumb": "images/commons-32571048/thumb.webp",
+        "medium": "images/commons-32571048/medium.webp",
+        "full": "images/commons-32571048/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Semuc_Champey,_Guatemala.jpg",
+        "credit": "Christopher Crouzet",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-130818987",
+      "kind": "still",
+      "name": "Lake Assale",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#776b9f",
+      "luminance": 0.45,
+      "files": {
+        "thumb": "images/commons-130818987/thumb.webp",
+        "medium": "images/commons-130818987/medium.webp",
+        "full": "images/commons-130818987/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Ethiopia_-_Lake_Assale.jpg",
+        "credit": "Thomas Fuhrmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-125193564",
+      "kind": "still",
+      "name": "Ama Dablam",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#5f6e81",
+      "luminance": 0.43,
+      "files": {
+        "thumb": "images/commons-125193564/thumb.webp",
+        "medium": "images/commons-125193564/medium.webp",
+        "full": "images/commons-125193564/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Ama_Dablam,_Nepal.jpg",
+        "credit": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-120402628",
+      "kind": "still",
+      "name": "Winter in Burabay",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1280,
+      "color": "#7388a3",
+      "luminance": 0.52,
+      "files": {
+        "thumb": "images/commons-120402628/thumb.webp",
+        "medium": "images/commons-120402628/medium.webp",
+        "full": "images/commons-120402628/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Burabay_winter.jpg",
+        "credit": "Казбеков Нуржан Есенгельдиевич",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-64390789",
+      "kind": "still",
+      "name": "Hunza Valley",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1646,
+      "color": "#798184",
+      "luminance": 0.5,
+      "files": {
+        "thumb": "images/commons-64390789/thumb.webp",
+        "medium": "images/commons-64390789/medium.webp",
+        "full": "images/commons-64390789/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Hunza_Valley,_view_from_Eagle%27s_Nest.jpg",
+        "credit": "Alllexxxis",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-127346228",
+      "kind": "still",
+      "name": "Birches in Snow",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1706,
+      "color": "#8f99a5",
+      "luminance": 0.6,
+      "files": {
+        "thumb": "images/commons-127346228/thumb.webp",
+        "medium": "images/commons-127346228/medium.webp",
+        "full": "images/commons-127346228/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:New_snow_on_birch_crowns_in_Tuntorp_3.jpg",
+        "credit": "W.carter",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-81668526",
+      "kind": "still",
+      "name": "Machapuchare at Dawn",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#777b7e",
+      "luminance": 0.48,
+      "files": {
+        "thumb": "images/commons-81668526/thumb.webp",
+        "medium": "images/commons-81668526/medium.webp",
+        "full": "images/commons-81668526/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Machapuchare_Himal-3797.jpg",
+        "credit": "Bijay Chaurasia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-164228977",
+      "kind": "still",
+      "name": "Mount Fuji at Sunset",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#8593aa",
+      "luminance": 0.58,
+      "files": {
+        "thumb": "images/commons-164228977/thumb.webp",
+        "medium": "images/commons-164228977/medium.webp",
+        "full": "images/commons-164228977/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg",
+        "credit": "Romain Guy",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-75993893",
+      "kind": "still",
+      "name": "Sossusvlei Dune",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1429,
+      "color": "#908b87",
+      "luminance": 0.56,
+      "files": {
+        "thumb": "images/commons-75993893/thumb.webp",
+        "medium": "images/commons-75993893/medium.webp",
+        "full": "images/commons-75993893/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Duna_en_Sossusvlei,_Namibia,_2018-08-06,_DD_002.jpg",
+        "credit": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-92652713",
+      "kind": "still",
+      "name": "White Dunes of Lençóis",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1709,
+      "color": "#515e68",
+      "luminance": 0.37,
+      "files": {
+        "thumb": "images/commons-92652713/thumb.webp",
+        "medium": "images/commons-92652713/medium.webp",
+        "full": "images/commons-92652713/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_dos_Len%C3%A7%C3%B3is_Maranhenses_Paulo_Cattelan_(03).jpg",
+        "credit": "Paulo Cattelan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-155491065",
+      "kind": "still",
+      "name": "Jökulsárlón Iceberg",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1467,
+      "color": "#adb6b5",
+      "luminance": 0.71,
+      "files": {
+        "thumb": "images/commons-155491065/thumb.webp",
+        "medium": "images/commons-155491065/medium.webp",
+        "full": "images/commons-155491065/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_glacier_lagoon,_Iceland,_20240718_1543_2199.jpg",
+        "credit": "Jakub Hałun",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-40162613",
+      "kind": "still",
+      "name": "Langtang Sunrise",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1647,
+      "color": "#7a746f",
+      "luminance": 0.46,
+      "files": {
+        "thumb": "images/commons-40162613/thumb.webp",
+        "medium": "images/commons-40162613/medium.webp",
+        "full": "images/commons-40162613/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Paints_of_sunrise_on_Langtang_National_Park.jpg",
+        "credit": "Q-lieb-in",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-129072977",
+      "kind": "still",
+      "name": "Mount Batok",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1709,
+      "color": "#807474",
+      "luminance": 0.47,
+      "files": {
+        "thumb": "images/commons-129072977/thumb.webp",
+        "medium": "images/commons-129072977/medium.webp",
+        "full": "images/commons-129072977/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Batok,_view_from_Bromo_volcano,_Java,_Indonesia,_20220820_0539_9409.jpg",
+        "credit": "Jakub Hałun",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-142835804",
+      "kind": "still",
+      "name": "Dawn on Cresta Signal",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#5a4e5f",
+      "luminance": 0.32,
+      "files": {
+        "thumb": "images/commons-142835804/thumb.webp",
+        "medium": "images/commons-142835804/medium.webp",
+        "full": "images/commons-142835804/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Aux_aurores_sur_la_Cresta_Signal.jpg",
+        "credit": "Nicola Beltraminelli",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-50115994",
+      "kind": "still",
+      "name": "Aurora over an Igloo",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1695,
+      "color": "#393945",
+      "luminance": 0.24,
+      "files": {
+        "thumb": "images/commons-50115994/thumb.webp",
+        "medium": "images/commons-50115994/medium.webp",
+        "full": "images/commons-50115994/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Aurora_australis_dancing_over_an_LED_illuminated_igloo.jpg",
+        "credit": "Ross Burgener",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-192986255",
+      "kind": "still",
+      "name": "Aurora in Estonia",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1703,
+      "color": "#243a3d",
+      "luminance": 0.23,
+      "files": {
+        "thumb": "images/commons-192986255/thumb.webp",
+        "medium": "images/commons-192986255/medium.webp",
+        "full": "images/commons-192986255/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Auroras_in_Estonia.jpg",
+        "credit": "Tarvo Kuus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-69470251",
+      "kind": "still",
+      "name": "Autumn Fog in Synevyr",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#a79989",
+      "luminance": 0.61,
+      "files": {
+        "thumb": "images/commons-69470251/thumb.webp",
+        "medium": "images/commons-69470251/medium.webp",
+        "full": "images/commons-69470251/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:21-224-5054_NNP_Synevyr_RB_18.jpg",
+        "credit": "Rbrechko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-79936661",
+      "kind": "still",
+      "name": "Night-shining Clouds",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#325d87",
+      "luminance": 0.36,
+      "files": {
+        "thumb": "images/commons-79936661/thumb.webp",
+        "medium": "images/commons-79936661/medium.webp",
+        "full": "images/commons-79936661/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Noctilucent-clouds-msu-6817.jpg",
+        "credit": "Matthias Süßen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-144681126",
+      "kind": "still",
+      "name": "Cayo Coco",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1709,
+      "color": "#cecac3",
+      "luminance": 0.8,
+      "files": {
+        "thumb": "images/commons-144681126/thumb.webp",
+        "medium": "images/commons-144681126/medium.webp",
+        "full": "images/commons-144681126/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cuba_-_Cayo_Coco.jpg",
+        "credit": "Didier Baertschiger",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-81954015",
+      "kind": "still",
+      "name": "Matterhorn",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#7f90af",
+      "luminance": 0.58,
+      "files": {
+        "thumb": "images/commons-81954015/thumb.webp",
+        "medium": "images/commons-81954015/medium.webp",
+        "full": "images/commons-81954015/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+        "credit": "Liridon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-42172133",
+      "kind": "still",
+      "name": "Morrão at Golden Hour",
+      "collection": "landscape",
+      "tags": [],
+      "width": 2560,
+      "height": 1572,
+      "color": "#958f80",
+      "luminance": 0.57,
+      "files": {
+        "thumb": "images/commons-42172133/thumb.webp",
+        "medium": "images/commons-42172133/medium.webp",
+        "full": "images/commons-42172133/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Morr%C3%A3o,_no_Parque_Nacional_da_Chapada_Diamantina_-_Bahia_crop_2.jpg",
+        "credit": "Jeilsonandrade, edited by Julian Herzog",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-80020485",
+      "kind": "still",
+      "name": "Neon in Shinjuku",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#4b3d36",
+      "luminance": 0.26,
+      "files": {
+        "thumb": "images/commons-80020485/thumb.webp",
+        "medium": "images/commons-80020485/medium.webp",
+        "full": "images/commons-80020485/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg",
+        "credit": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-36141174",
+      "kind": "still",
+      "name": "Prague at Dawn",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1549,
+      "color": "#3e302c",
+      "luminance": 0.2,
+      "files": {
+        "thumb": "images/commons-36141174/thumb.webp",
+        "medium": "images/commons-36141174/medium.webp",
+        "full": "images/commons-36141174/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Prague_skyline_at_dawn.jpg",
+        "credit": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-82284212",
+      "kind": "still",
+      "name": "Hong Kong Harbour",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1210,
+      "color": "#5d5758",
+      "luminance": 0.36,
+      "files": {
+        "thumb": "images/commons-82284212/thumb.webp",
+        "medium": "images/commons-82284212/medium.webp",
+        "full": "images/commons-82284212/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Night_2019-06-11.jpg",
+        "credit": "Benh LIEU SONG ( Flickr )",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-198515571",
+      "kind": "still",
+      "name": "Sugarloaf at Sunset",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1566,
+      "color": "#756b63",
+      "luminance": 0.43,
+      "files": {
+        "thumb": "images/commons-198515571/thumb.webp",
+        "medium": "images/commons-198515571/medium.webp",
+        "full": "images/commons-198515571/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset,_Brazil_3.jpg",
+        "credit": "Wilfredor",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-143198012",
+      "kind": "still",
+      "name": "Snow over Québec",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#abb1ba",
+      "luminance": 0.69,
+      "files": {
+        "thumb": "images/commons-143198012/thumb.webp",
+        "medium": "images/commons-143198012/medium.webp",
+        "full": "images/commons-143198012/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Snow-covered_Quebec_City_skyline_in_fog.jpg",
+        "credit": "Wilfredor",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-75995171",
+      "kind": "still",
+      "name": "Shanghai Skyline",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1280,
+      "color": "#929cbc",
+      "luminance": 0.61,
+      "files": {
+        "thumb": "images/commons-75995171/thumb.webp",
+        "medium": "images/commons-75995171/medium.webp",
+        "full": "images/commons-75995171/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+        "credit": "King of Hearts",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-66006858",
+      "kind": "still",
+      "name": "Blue Streets of Chefchaouen",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#637296",
+      "luminance": 0.45,
+      "files": {
+        "thumb": "images/commons-66006858/thumb.webp",
+        "medium": "images/commons-66006858/medium.webp",
+        "full": "images/commons-66006858/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:2018_01_(Blue)_-_Chaouen.jpg",
+        "credit": "Fbrandao.1963",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-70543317",
+      "kind": "still",
+      "name": "Singapore at the Bay",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1737,
+      "color": "#312b25",
+      "luminance": 0.18,
+      "files": {
+        "thumb": "images/commons-70543317/thumb.webp",
+        "medium": "images/commons-70543317/medium.webp",
+        "full": "images/commons-70543317/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_the_Central_Business_District_of_Singapore_with_Esplanade_Bridge.jpg",
+        "credit": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-153071837",
+      "kind": "still",
+      "name": "Morning in Venice",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1708,
+      "color": "#774f36",
+      "luminance": 0.34,
+      "files": {
+        "thumb": "images/commons-153071837/thumb.webp",
+        "medium": "images/commons-153071837/medium.webp",
+        "full": "images/commons-153071837/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Venezia_-_Punta_della_Dogana_-_2024-09-24_07-52-02_001.jpg",
+        "credit": "Matteo Pappadopoli",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-32814337",
+      "kind": "still",
+      "name": "Île de la Cité at Dusk",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1280,
+      "color": "#4d5d69",
+      "luminance": 0.36,
+      "files": {
+        "thumb": "images/commons-32814337/thumb.webp",
+        "medium": "images/commons-32814337/medium.webp",
+        "full": "images/commons-32814337/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_and_%C3%8Ele_de_la_Cit%C3%A9_at_dusk_140516_1.jpg",
+        "credit": "DXR",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-7525469",
+      "kind": "still",
+      "name": "Kobe at Night",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#2e292b",
+      "luminance": 0.16,
+      "files": {
+        "thumb": "images/commons-7525469/thumb.webp",
+        "medium": "images/commons-7525469/medium.webp",
+        "full": "images/commons-7525469/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Night_view_of_Rokk%C5%8D_Island_and_Higashinada-ku,_Kobe,_Japan.jpg",
+        "credit": "Laitr Keiows",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-87409729",
+      "kind": "still",
+      "name": "Willemstad Waterfront",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1362,
+      "color": "#8b95a5",
+      "luminance": 0.59,
+      "files": {
+        "thumb": "images/commons-87409729/thumb.webp",
+        "medium": "images/commons-87409729/medium.webp",
+        "full": "images/commons-87409729/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_Otrobanda,_Willemstad,_Cura%C3%A7ao_-_February_2020.jpg",
+        "credit": "Martin Falbisoner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-152757030",
+      "kind": "still",
+      "name": "Salzburg Old Town",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1303,
+      "color": "#758289",
+      "luminance": 0.5,
+      "files": {
+        "thumb": "images/commons-152757030/thumb.webp",
+        "medium": "images/commons-152757030/medium.webp",
+        "full": "images/commons-152757030/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Salzburg_Altstadt_Panorama_20240728_Gold_P.jpg",
+        "credit": "Uoaei1",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-40314843",
+      "kind": "still",
+      "name": "London from Waterloo Bridge",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1259,
+      "color": "#32537e",
+      "luminance": 0.33,
+      "files": {
+        "thumb": "images/commons-40314843/thumb.webp",
+        "medium": "images/commons-40314843/medium.webp",
+        "full": "images/commons-40314843/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:London_Skyline_from_Waterloo_Bridge,_London,_UK_-_Diliff.jpg",
+        "credit": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-82266903",
+      "kind": "still",
+      "name": "Vienna on the Danube Canal",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1695,
+      "color": "#39525e",
+      "luminance": 0.33,
+      "files": {
+        "thumb": "images/commons-82266903/thumb.webp",
+        "medium": "images/commons-82266903/medium.webp",
+        "full": "images/commons-82266903/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:2019_-_Urania_am_Abend_am_Donaukanal.jpg",
+        "credit": "Moahim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-74220769",
+      "kind": "still",
+      "name": "Little Venice, Colmar",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1641,
+      "color": "#888076",
+      "luminance": 0.51,
+      "files": {
+        "thumb": "images/commons-74220769/thumb.webp",
+        "medium": "images/commons-74220769/medium.webp",
+        "full": "images/commons-74220769/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Little_Venice_in_Colmar_01.jpg",
+        "credit": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-37636123",
+      "kind": "still",
+      "name": "Taipei at Sunrise",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1444,
+      "color": "#565059",
+      "luminance": 0.32,
+      "files": {
+        "thumb": "images/commons-37636123/thumb.webp",
+        "medium": "images/commons-37636123/medium.webp",
+        "full": "images/commons-37636123/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:1_taipei_sunrise_panorama_dxr_edit_pangen_141215_1.jpg",
+        "credit": "Chensiyuan , edit by DXR",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-27948211",
+      "kind": "still",
+      "name": "The Acropolis from Philopappos",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1600,
+      "color": "#7b8074",
+      "luminance": 0.5,
+      "files": {
+        "thumb": "images/commons-27948211/thumb.webp",
+        "medium": "images/commons-27948211/medium.webp",
+        "full": "images/commons-27948211/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg",
+        "credit": "A.Savin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-69289480",
+      "kind": "still",
+      "name": "Riyadh Skyline",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#67596d",
+      "luminance": 0.38,
+      "files": {
+        "thumb": "images/commons-69289480/thumb.webp",
+        "medium": "images/commons-69289480/medium.webp",
+        "full": "images/commons-69289480/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-51709747",
+      "kind": "still",
+      "name": "Golden Gate at Night",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#303342",
+      "luminance": 0.21,
+      "files": {
+        "thumb": "images/commons-51709747/thumb.webp",
+        "medium": "images/commons-51709747/medium.webp",
+        "full": "images/commons-51709747/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge,_San_Francisco,_California_LCCN2013633353.tif",
+        "credit": "Carol M. Highsmith",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-143425957",
+      "kind": "still",
+      "name": "Rama VIII Bridge",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#989f9d",
+      "luminance": 0.62,
+      "files": {
+        "thumb": "images/commons-143425957/thumb.webp",
+        "medium": "images/commons-143425957/medium.webp",
+        "full": "images/commons-143425957/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Bangkok_-_Rama_VIII_Bridge_at_sunrise_Jan_2024.jpg",
+        "credit": "Dominic Nelson",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-72904764",
+      "kind": "still",
+      "name": "Kamianets Bridge",
+      "collection": "city",
+      "tags": [],
+      "width": 2560,
+      "height": 1652,
+      "color": "#525450",
+      "luminance": 0.32,
+      "files": {
+        "thumb": "images/commons-72904764/thumb.webp",
+        "medium": "images/commons-72904764/medium.webp",
+        "full": "images/commons-72904764/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:68-104-0039_Kamianets-Podilskyi_Bridge_RB_18.jpg",
+        "credit": "Rbrechko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-7914551",
+      "kind": "still",
+      "name": "Lagoon Nebula",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1714,
+      "color": "#56393b",
+      "luminance": 0.26,
+      "files": {
+        "thumb": "images/commons-7914551/thumb.webp",
+        "medium": "images/commons-7914551/medium.webp",
+        "full": "images/commons-7914551/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Lagoon_Nebula_(ESO).jpg",
+        "credit": "ESO/S. Guisard",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-66610979",
+      "kind": "still",
+      "name": "A Farewell to Saturn",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1067,
+      "color": "#0c0b08",
+      "luminance": 0.04,
+      "files": {
+        "thumb": "images/commons-66610979/thumb.webp",
+        "medium": "images/commons-66610979/medium.webp",
+        "full": "images/commons-66610979/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:PIA17218_%E2%80%93_A_Farewell_to_Saturn,_Brightened_Version.jpg",
+        "credit": "NASA / JPL-Caltech / Space Science Institute",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-12654493",
+      "kind": "still",
+      "name": "Andromeda",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1682,
+      "color": "#1a161a",
+      "luminance": 0.09,
+      "files": {
+        "thumb": "images/commons-12654493/thumb.webp",
+        "medium": "images/commons-12654493/medium.webp",
+        "full": "images/commons-12654493/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg",
+        "credit": "Adam Evans",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-106458854",
+      "kind": "still",
+      "name": "Milky Way over Llyn Ogwen",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1404,
+      "color": "#56504a",
+      "luminance": 0.32,
+      "files": {
+        "thumb": "images/commons-106458854/thumb.webp",
+        "medium": "images/commons-106458854/medium.webp",
+        "full": "images/commons-106458854/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Llyn_Ogwen_Milky_Way.jpg",
+        "credit": "John Badham",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-188330565",
+      "kind": "still",
+      "name": "Solar Eclipse from Artemis II",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#171719",
+      "luminance": 0.09,
+      "files": {
+        "thumb": "images/commons-188330565/thumb.webp",
+        "medium": "images/commons-188330565/medium.webp",
+        "full": "images/commons-188330565/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg",
+        "credit": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-30574320",
+      "kind": "still",
+      "name": "Veil Nebula",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1051,
+      "color": "#372334",
+      "luminance": 0.17,
+      "files": {
+        "thumb": "images/commons-30574320/thumb.webp",
+        "medium": "images/commons-30574320/medium.webp",
+        "full": "images/commons-30574320/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Veil_Nebula_-_NGC6960.jpg",
+        "credit": "Ken Crawford",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-15728898",
+      "kind": "still",
+      "name": "Tycho Crater",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1176,
+      "color": "#393939",
+      "luminance": 0.22,
+      "files": {
+        "thumb": "images/commons-15728898/thumb.webp",
+        "medium": "images/commons-15728898/medium.webp",
+        "full": "images/commons-15728898/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:LRO_Tycho_Central_Peak.jpg",
+        "credit": "NASA / GSFC / Arizona State Univ. / Lunar Reconnaissance Orbiter",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-24958921",
+      "kind": "still",
+      "name": "Heart of the Milky Way",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1280,
+      "color": "#423265",
+      "luminance": 0.24,
+      "files": {
+        "thumb": "images/commons-24958921/thumb.webp",
+        "medium": "images/commons-24958921/medium.webp",
+        "full": "images/commons-24958921/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+        "credit": "NASA/JPL-Caltech/ESA/CXC/STScI",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-18910113",
+      "kind": "still",
+      "name": "Spiral Galaxy NGC 2683",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1326,
+      "color": "#282728",
+      "luminance": 0.16,
+      "files": {
+        "thumb": "images/commons-18910113/thumb.webp",
+        "medium": "images/commons-18910113/medium.webp",
+        "full": "images/commons-18910113/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:NGC_2683_Spiral_galaxy.jpg",
+        "credit": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-21884987",
+      "kind": "still",
+      "name": "Eta Carinae",
+      "collection": "space",
+      "tags": [],
+      "width": 1920,
+      "height": 935,
+      "color": "#654d53",
+      "luminance": 0.33,
+      "files": {
+        "thumb": "images/commons-21884987/thumb.webp",
+        "medium": "images/commons-21884987/medium.webp",
+        "full": "images/commons-21884987/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Eta_Carinae_Nebula.jpg",
+        "credit": "European Southern Observatory",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-91415426",
+      "kind": "still",
+      "name": "Milky Way over the Altiplano",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#41304a",
+      "luminance": 0.23,
+      "files": {
+        "thumb": "images/commons-91415426/thumb.webp",
+        "medium": "images/commons-91415426/medium.webp",
+        "full": "images/commons-91415426/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Milky_way_seen_from_bolivian_high_altiplano_03.jpg",
+        "credit": "Thomas Fuhrmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-1319915",
+      "kind": "still",
+      "name": "Saturn Eclipse",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1262,
+      "color": "#0b0a0b",
+      "luminance": 0.04,
+      "files": {
+        "thumb": "images/commons-1319915/thumb.webp",
+        "medium": "images/commons-1319915/medium.webp",
+        "full": "images/commons-1319915/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Saturn_eclipse.jpg",
+        "credit": "NASA/JPL/Space Science Institute",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-198807835",
+      "kind": "still",
+      "name": "The Pleiades",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1712,
+      "color": "#242e3f",
+      "luminance": 0.19,
+      "files": {
+        "thumb": "images/commons-198807835/thumb.webp",
+        "medium": "images/commons-198807835/medium.webp",
+        "full": "images/commons-198807835/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:M45-Les_Pl%C3%A9iades_Hamois_le_28-12-2024-Luc_Viatour.jpg",
+        "credit": "Lviatour",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-198349845",
+      "kind": "still",
+      "name": "Dumbbell Nebula",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#1c2028",
+      "luminance": 0.13,
+      "files": {
+        "thumb": "images/commons-198349845/thumb.webp",
+        "medium": "images/commons-198349845/medium.webp",
+        "full": "images/commons-198349845/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:M27-Dumbbell_Nebula-29-07-2026.jpg",
+        "credit": "Lviatour",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-57137850",
+      "kind": "still",
+      "name": "Kaiser Crater Dunes",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1600,
+      "color": "#534f3a",
+      "luminance": 0.31,
+      "files": {
+        "thumb": "images/commons-57137850/thumb.webp",
+        "medium": "images/commons-57137850/medium.webp",
+        "full": "images/commons-57137850/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:PIA20736_Glowing_Gullies_in_Kaiser_Crater_Dunes.jpg",
+        "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-51317508",
+      "kind": "still",
+      "name": "Hubble Peers into the Storm",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1546,
+      "color": "#4c4d56",
+      "luminance": 0.31,
+      "files": {
+        "thumb": "images/commons-51317508/thumb.webp",
+        "medium": "images/commons-51317508/medium.webp",
+        "full": "images/commons-51317508/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Hubble_Peers_into_the_Storm_(29563971405).jpg",
+        "credit": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-188330032",
+      "kind": "still",
+      "name": "Earthset",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#1b1a19",
+      "luminance": 0.1,
+      "files": {
+        "thumb": "images/commons-188330032/thumb.webp",
+        "medium": "images/commons-188330032/medium.webp",
+        "full": "images/commons-188330032/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Earthset_(art002e009288).jpg",
+        "credit": "NASA",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-21478447",
+      "kind": "still",
+      "name": "Spaghetti Nebula",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1378,
+      "color": "#3c2d32",
+      "luminance": 0.2,
+      "files": {
+        "thumb": "images/commons-21478447/thumb.webp",
+        "medium": "images/commons-21478447/medium.webp",
+        "full": "images/commons-21478447/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Simeis_147.jpg",
+        "credit": "Rogelio Bernal Andreo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-179998226",
+      "kind": "still",
+      "name": "Comet and Northern Lights",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1710,
+      "color": "#343a36",
+      "luminance": 0.24,
+      "files": {
+        "thumb": "images/commons-179998226/thumb.webp",
+        "medium": "images/commons-179998226/medium.webp",
+        "full": "images/commons-179998226/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Comet_C_2025_A6_Lemmon_and_Northen_lights_in_Maarja-Magdaleena.jpg",
+        "credit": "FoxBill",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-68368641",
+      "kind": "still",
+      "name": "Matara Crater",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1600,
+      "color": "#483e3c",
+      "luminance": 0.25,
+      "files": {
+        "thumb": "images/commons-68368641/thumb.webp",
+        "medium": "images/commons-68368641/medium.webp",
+        "full": "images/commons-68368641/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:PIA22349_%E2%80%93_Gullies_of_Matara_Crater.jpg",
+        "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-77916527",
+      "kind": "still",
+      "name": "Black Hole M87",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1491,
+      "color": "#1e0b04",
+      "luminance": 0.07,
+      "files": {
+        "thumb": "images/commons-77916527/thumb.webp",
+        "medium": "images/commons-77916527/medium.webp",
+        "full": "images/commons-77916527/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg",
+        "credit": "Event Horizon Telescope",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-122383",
+      "kind": "still",
+      "name": "Sombrero Galaxy",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1435,
+      "color": "#363634",
+      "luminance": 0.22,
+      "files": {
+        "thumb": "images/commons-122383/thumb.webp",
+        "medium": "images/commons-122383/medium.webp",
+        "full": "images/commons-122383/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:M104_ngc4594_sombrero_galaxy_hi-res.jpg",
+        "credit": "NASA/ESA and The Hubble Heritage Team (STScI/AURA)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-64202056",
+      "kind": "still",
+      "name": "Storm on Jupiter",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#343639",
+      "luminance": 0.21,
+      "files": {
+        "thumb": "images/commons-64202056/thumb.webp",
+        "medium": "images/commons-64202056/medium.webp",
+        "full": "images/commons-64202056/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Jovian_Tempest.tif",
+        "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-199828400",
+      "kind": "still",
+      "name": "California Nebula",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1706,
+      "color": "#3f343c",
+      "luminance": 0.23,
+      "files": {
+        "thumb": "images/commons-199828400/thumb.webp",
+        "medium": "images/commons-199828400/medium.webp",
+        "full": "images/commons-199828400/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:California-NGC1499-Luc_Viatour-30-11-2024.jpg",
+        "credit": "Luc Viatour",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-42268051",
+      "kind": "still",
+      "name": "Moonrise from Orbit",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1704,
+      "color": "#161210",
+      "luminance": 0.07,
+      "files": {
+        "thumb": "images/commons-42268051/thumb.webp",
+        "medium": "images/commons-42268051/medium.webp",
+        "full": "images/commons-42268051/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Good_Morning_From_the_International_Space_Station.jpg",
+        "credit": "NASA/Scott Kelly",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-45591092",
+      "kind": "still",
+      "name": "Oak under the Stars",
+      "collection": "space",
+      "tags": [],
+      "width": 2560,
+      "height": 1709,
+      "color": "#325a7c",
+      "luminance": 0.35,
+      "files": {
+        "thumb": "images/commons-45591092/thumb.webp",
+        "medium": "images/commons-45591092/medium.webp",
+        "full": "images/commons-45591092/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Iridiumi_satelliidi_s%C3%A4hvatus.jpg",
+        "credit": "Martin Mark",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-53194723",
+      "kind": "still",
+      "name": "Red Panda",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1696,
+      "color": "#5e6055",
+      "luminance": 0.37,
+      "files": {
+        "thumb": "images/commons-53194723/thumb.webp",
+        "medium": "images/commons-53194723/medium.webp",
+        "full": "images/commons-53194723/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+        "credit": "Mathias Appel",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-52452680",
+      "kind": "still",
+      "name": "Polar Bear on Drift Ice",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#8a9aa8",
+      "luminance": 0.59,
+      "files": {
+        "thumb": "images/commons-52452680/thumb.webp",
+        "medium": "images/commons-52452680/medium.webp",
+        "full": "images/commons-52452680/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg",
+        "credit": "Andreas Weith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-154920936",
+      "kind": "still",
+      "name": "Flamingo Taking Flight",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#8a857a",
+      "luminance": 0.52,
+      "files": {
+        "thumb": "images/commons-154920936/thumb.webp",
+        "medium": "images/commons-154920936/medium.webp",
+        "full": "images/commons-154920936/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:002_Greater_flamingo_taking_off_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-39491048",
+      "kind": "still",
+      "name": "Cheetah Cub",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#7b6f4e",
+      "luminance": 0.44,
+      "files": {
+        "thumb": "images/commons-39491048/thumb.webp",
+        "medium": "images/commons-39491048/medium.webp",
+        "full": "images/commons-39491048/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_cub.jpg",
+        "credit": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-180929116",
+      "kind": "still",
+      "name": "Rosy-faced Lovebirds",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#9d8e70",
+      "luminance": 0.56,
+      "files": {
+        "thumb": "images/commons-180929116/thumb.webp",
+        "medium": "images/commons-180929116/medium.webp",
+        "full": "images/commons-180929116/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:087_Rosy-faced_lovebird_couple_cuddling_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-142531276",
+      "kind": "still",
+      "name": "Harbor Seal in Iceland",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1708,
+      "color": "#9dbbd6",
+      "luminance": 0.72,
+      "files": {
+        "thumb": "images/commons-142531276/thumb.webp",
+        "medium": "images/commons-142531276/medium.webp",
+        "full": "images/commons-142531276/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:021_Wild_smiling_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_(Iceland)_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-40070011",
+      "kind": "still",
+      "name": "Egret in the Mangroves",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#383831",
+      "luminance": 0.22,
+      "files": {
+        "thumb": "images/commons-40070011/thumb.webp",
+        "medium": "images/commons-40070011/medium.webp",
+        "full": "images/commons-40070011/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Ardea_alba_in_mangrove.jpg",
+        "credit": "Tomascastelazo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-121086230",
+      "kind": "still",
+      "name": "Serengeti Leopard",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1708,
+      "color": "#7b726d",
+      "luminance": 0.46,
+      "files": {
+        "thumb": "images/commons-121086230/thumb.webp",
+        "medium": "images/commons-121086230/medium.webp",
+        "full": "images/commons-121086230/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:001_Juvenile_leopard_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-107017523",
+      "kind": "still",
+      "name": "Macaw in Flight",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1600,
+      "color": "#8c8374",
+      "luminance": 0.52,
+      "files": {
+        "thumb": "images/commons-107017523/thumb.webp",
+        "medium": "images/commons-107017523/medium.webp",
+        "full": "images/commons-107017523/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Blue-throated_macaw_in_flight.jpg",
+        "credit": "Carsten Steger",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-75377816",
+      "kind": "still",
+      "name": "Vicuñas in the Salt Flats",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1387,
+      "color": "#8d9db3",
+      "luminance": 0.61,
+      "files": {
+        "thumb": "images/commons-75377816/thumb.webp",
+        "medium": "images/commons-75377816/medium.webp",
+        "full": "images/commons-75377816/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Vicugna_vicugna_Salar_de_Chalviri.jpg",
+        "credit": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-3402785",
+      "kind": "still",
+      "name": "Falkland Penguins",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2048,
+      "height": 1361,
+      "color": "#697f7a",
+      "luminance": 0.48,
+      "files": {
+        "thumb": "images/commons-3402785/thumb.webp",
+        "medium": "images/commons-3402785/medium.webp",
+        "full": "images/commons-3402785/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Falkland_Islands_Penguins_49.jpg",
+        "credit": "Ben Tubby",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-196080378",
+      "kind": "still",
+      "name": "Lion in the Serengeti",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1708,
+      "color": "#b18f6b",
+      "luminance": 0.58,
+      "files": {
+        "thumb": "images/commons-196080378/thumb.webp",
+        "medium": "images/commons-196080378/medium.webp",
+        "full": "images/commons-196080378/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-134376914",
+      "kind": "still",
+      "name": "Great Blue Turaco",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#557349",
+      "luminance": 0.42,
+      "files": {
+        "thumb": "images/commons-134376914/thumb.webp",
+        "medium": "images/commons-134376914/medium.webp",
+        "full": "images/commons-134376914/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:017_Great_blue_turaco_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-157262842",
+      "kind": "still",
+      "name": "Highland Red Fox",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#6e7845",
+      "luminance": 0.45,
+      "files": {
+        "thumb": "images/commons-157262842/thumb.webp",
+        "medium": "images/commons-157262842/medium.webp",
+        "full": "images/commons-157262842/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Red_fox_(Vulpes_vulpes_crucigera)_Skalnate_Pleso_2.jpg",
+        "credit": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-3101074",
+      "kind": "still",
+      "name": "Sea Otter",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#9d9999",
+      "luminance": 0.6,
+      "files": {
+        "thumb": "images/commons-3101074/thumb.webp",
+        "medium": "images/commons-3101074/medium.webp",
+        "full": "images/commons-3101074/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Sea-otter-morro-bay_13.jpg",
+        "credit": "Mike Baird from Morro Bay, USA ( bairdphotos.com )",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-24799326",
+      "kind": "still",
+      "name": "Namaqua Chameleon",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1706,
+      "color": "#a4a29c",
+      "luminance": 0.63,
+      "files": {
+        "thumb": "images/commons-24799326/thumb.webp",
+        "medium": "images/commons-24799326/medium.webp",
+        "full": "images/commons-24799326/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Chamaeleo_namaquensis_(Namib-Naukluft,_2011).jpg",
+        "credit": "Yathin S Krishnappa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-38247462",
+      "kind": "still",
+      "name": "Vervain Hummingbird",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1706,
+      "color": "#5a6744",
+      "luminance": 0.38,
+      "files": {
+        "thumb": "images/commons-38247462/thumb.webp",
+        "medium": "images/commons-38247462/medium.webp",
+        "full": "images/commons-38247462/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Vervain_hummingbird_(Mellisuga_minima).jpg",
+        "credit": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-107233157",
+      "kind": "still",
+      "name": "Indian Peafowl",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1649,
+      "color": "#57624e",
+      "luminance": 0.37,
+      "files": {
+        "thumb": "images/commons-107233157/thumb.webp",
+        "medium": "images/commons-107233157/medium.webp",
+        "full": "images/commons-107233157/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_an_Indian_peafowl.jpg",
+        "credit": "Clément Bardot",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-178892051",
+      "kind": "still",
+      "name": "Burrowing Owl",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#9ab8d9",
+      "luminance": 0.71,
+      "files": {
+        "thumb": "images/commons-178892051/thumb.webp",
+        "medium": "images/commons-178892051/medium.webp",
+        "full": "images/commons-178892051/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Southern_burrowing_owl_(Athene_cunicularia_cunicularia)_Colonia.jpg",
+        "credit": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-40202049",
+      "kind": "still",
+      "name": "Cormorants at Dusk",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#a3844f",
+      "luminance": 0.53,
+      "files": {
+        "thumb": "images/commons-40202049/thumb.webp",
+        "medium": "images/commons-40202049/medium.webp",
+        "full": "images/commons-40202049/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Camargue_%C3%89tang_de_Vaccar%C3%A8s.jpg",
+        "credit": "Ddeveze",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-89910053",
+      "kind": "still",
+      "name": "Birds in Golden Mist",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#d79d48",
+      "luminance": 0.66,
+      "files": {
+        "thumb": "images/commons-89910053/thumb.webp",
+        "medium": "images/commons-89910053/medium.webp",
+        "full": "images/commons-89910053/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Phalacrocorax_carbo,_Egretta_garzetta_and_Mareca_strepera_in_Taudha_Lake.jpg",
+        "credit": "Prasan Shrestha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-120511339",
+      "kind": "still",
+      "name": "Young Chamois in Snow",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#afabb8",
+      "luminance": 0.68,
+      "files": {
+        "thumb": "images/commons-120511339/thumb.webp",
+        "medium": "images/commons-120511339/medium.webp",
+        "full": "images/commons-120511339/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:006_Wild_Baby_Alpine_Chamois_Creux_du_Van_and_Swiss_Alps_Sunset_colors_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-91854263",
+      "kind": "still",
+      "name": "Three Giraffes",
+      "collection": "wildlife",
+      "tags": [],
+      "width": 2560,
+      "height": 1703,
+      "color": "#acb3b2",
+      "luminance": 0.7,
+      "files": {
+        "thumb": "images/commons-91854263/thumb.webp",
+        "medium": "images/commons-91854263/medium.webp",
+        "full": "images/commons-91854263/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg",
+        "credit": "Byrdyak",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-58376597",
+      "kind": "still",
+      "name": "Cherry Blossom Buds",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#5178b6",
+      "luminance": 0.47,
+      "files": {
+        "thumb": "images/commons-58376597/thumb.webp",
+        "medium": "images/commons-58376597/medium.webp",
+        "full": "images/commons-58376597/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cherry_blossom_buds_1.jpg",
+        "credit": "W.carter",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-69116655",
+      "kind": "still",
+      "name": "A Field of Sunflowers",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1704,
+      "color": "#638691",
+      "luminance": 0.52,
+      "files": {
+        "thumb": "images/commons-69116655/thumb.webp",
+        "medium": "images/commons-69116655/medium.webp",
+        "full": "images/commons-69116655/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Eberndorf_K%C3%B6cking_Sonnenblumenfeld_Biohof_Tomic_18072014_0792.jpg",
+        "credit": "Johann Jaritz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-77675052",
+      "kind": "still",
+      "name": "White Orchid",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#6c636c",
+      "luminance": 0.4,
+      "files": {
+        "thumb": "images/commons-77675052/thumb.webp",
+        "medium": "images/commons-77675052/medium.webp",
+        "full": "images/commons-77675052/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_Cultivar_White_01.jpg",
+        "credit": "Uoaei1",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-125670433",
+      "kind": "still",
+      "name": "Crimson Cherry Leaves",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#7f372a",
+      "luminance": 0.32,
+      "files": {
+        "thumb": "images/commons-125670433/thumb.webp",
+        "medium": "images/commons-125670433/medium.webp",
+        "full": "images/commons-125670433/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Red_cherry_leaves_on_branches_in_Tuntorp.jpg",
+        "credit": "W.carter",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-200914828",
+      "kind": "still",
+      "name": "Dahlia ‘Potgieter’",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#4c5119",
+      "luminance": 0.3,
+      "files": {
+        "thumb": "images/commons-200914828/thumb.webp",
+        "medium": "images/commons-200914828/medium.webp",
+        "full": "images/commons-200914828/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Dahlie_%27Potgieter%27_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg.jpg",
+        "credit": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-77980555",
+      "kind": "still",
+      "name": "Twin Dragon Trees",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#505c52",
+      "luminance": 0.35,
+      "files": {
+        "thumb": "images/commons-77980555/thumb.webp",
+        "medium": "images/commons-77980555/medium.webp",
+        "full": "images/commons-77980555/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Dragos_Gemelos_-_Bre%C3%B1a_Alta_-_La_Palma_02.jpg",
+        "credit": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-33263249",
+      "kind": "still",
+      "name": "Lady’s Slipper Orchid",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#354f1a",
+      "luminance": 0.28,
+      "files": {
+        "thumb": "images/commons-33263249/thumb.webp",
+        "medium": "images/commons-33263249/medium.webp",
+        "full": "images/commons-33263249/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cypripedium_calceolus_-_Kaunis_kuldking_Keila.jpg",
+        "credit": "Ivar Leidus",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-11345799",
+      "kind": "still",
+      "name": "Mirabelle Plum Blossom",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1695,
+      "color": "#838885",
+      "luminance": 0.53,
+      "files": {
+        "thumb": "images/commons-11345799/thumb.webp",
+        "medium": "images/commons-11345799/medium.webp",
+        "full": "images/commons-11345799/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Blossom_of_Mirabelle_plum.jpg",
+        "credit": "Trachemys",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-30273528",
+      "kind": "still",
+      "name": "Purple Coneflower",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1706,
+      "color": "#807667",
+      "luminance": 0.47,
+      "files": {
+        "thumb": "images/commons-30273528/thumb.webp",
+        "medium": "images/commons-30273528/medium.webp",
+        "full": "images/commons-30273528/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Echinacea_purpurea,_Jard%C3%ADn_Bot%C3%A1nico,_M%C3%BAnich,_Alemania,_2013-09-08,_DD_01.jpg",
+        "credit": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-196721727",
+      "kind": "still",
+      "name": "Sunflower Spiral",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#b58f20",
+      "luminance": 0.59,
+      "files": {
+        "thumb": "images/commons-196721727/thumb.webp",
+        "medium": "images/commons-196721727/medium.webp",
+        "full": "images/commons-196721727/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2026_G1.jpg",
+        "credit": "George Chernilevsky",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-23314631",
+      "kind": "still",
+      "name": "Quiver Tree Forest",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1700,
+      "color": "#625952",
+      "luminance": 0.36,
+      "files": {
+        "thumb": "images/commons-23314631/thumb.webp",
+        "medium": "images/commons-23314631/medium.webp",
+        "full": "images/commons-23314631/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6cherbaumwald-01.jpg",
+        "credit": "Hans Stieglitz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-120310869",
+      "kind": "still",
+      "name": "Crocosmia Buds",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#9ca934",
+      "luminance": 0.64,
+      "files": {
+        "thumb": "images/commons-120310869/thumb.webp",
+        "medium": "images/commons-120310869/medium.webp",
+        "full": "images/commons-120310869/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Bloemknoppen_van_een_Crocosmia._10-07-2022._(d.j.b)_02.jpg",
+        "credit": "Dominicus Johannes Bergsma",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-194066854",
+      "kind": "still",
+      "name": "Cardoon in Crete",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#797d8c",
+      "luminance": 0.5,
+      "files": {
+        "thumb": "images/commons-194066854/thumb.webp",
+        "medium": "images/commons-194066854/medium.webp",
+        "full": "images/commons-194066854/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cynara-cardunculus-Sitia-Crete-Greece-3.jpg",
+        "credit": "Petro Stelte",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-36555673",
+      "kind": "still",
+      "name": "Orchard Rose",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1694,
+      "color": "#564941",
+      "luminance": 0.31,
+      "files": {
+        "thumb": "images/commons-36555673/thumb.webp",
+        "medium": "images/commons-36555673/medium.webp",
+        "full": "images/commons-36555673/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Comestible_rose_in_the_Laquenexy_orchard_garden,_Moselle,_France_(01).jpg",
+        "credit": "M0tty",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-94303120",
+      "kind": "still",
+      "name": "Dewberry Fruit",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#8f8a55",
+      "luminance": 0.54,
+      "files": {
+        "thumb": "images/commons-94303120/thumb.webp",
+        "medium": "images/commons-94303120/medium.webp",
+        "full": "images/commons-94303120/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Rubus_caesius_fruit_-_Keila.jpg",
+        "credit": "Ivar Leidus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-48620974",
+      "kind": "still",
+      "name": "Summer Meadow",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1440,
+      "color": "#898f84",
+      "luminance": 0.55,
+      "files": {
+        "thumb": "images/commons-48620974/thumb.webp",
+        "medium": "images/commons-48620974/medium.webp",
+        "full": "images/commons-48620974/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Brandenburg_Unteres_Odertal_Polderwiese_Sommer_0122.JPG",
+        "credit": "GentsBilder",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-27564892",
+      "kind": "still",
+      "name": "Tiger Flower",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1682,
+      "color": "#62644b",
+      "luminance": 0.39,
+      "files": {
+        "thumb": "images/commons-27564892/thumb.webp",
+        "medium": "images/commons-27564892/medium.webp",
+        "full": "images/commons-27564892/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Tigridia_pavonia_flower.jpg",
+        "credit": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-144468535",
+      "kind": "still",
+      "name": "Narcissus in Nagai Park",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1707,
+      "color": "#485047",
+      "luminance": 0.3,
+      "files": {
+        "thumb": "images/commons-144468535/thumb.webp",
+        "medium": "images/commons-144468535/medium.webp",
+        "full": "images/commons-144468535/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:Flower_of_Narcissus_tazetta_at_Nagai_Park,_January_2024_-_1393.jpg",
+        "credit": "Laitche",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-02"
+    },
+    {
+      "id": "commons-180086223",
+      "kind": "still",
+      "name": "Camel Thorn, Deadvlei",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1708,
+      "color": "#968d94",
+      "luminance": 0.57,
+      "files": {
+        "thumb": "images/commons-180086223/thumb.webp",
+        "medium": "images/commons-180086223/medium.webp",
+        "full": "images/commons-180086223/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:054e_Dead_camel_thorn_tree_in_Deadvlei_Photo_by_Giles_Laurent.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "commons-159299741",
+      "kind": "still",
+      "name": "Grasses at Sunset",
+      "collection": "botanical",
+      "tags": [],
+      "width": 2560,
+      "height": 1709,
+      "color": "#ca955a",
+      "luminance": 0.62,
+      "files": {
+        "thumb": "images/commons-159299741/thumb.webp",
+        "medium": "images/commons-159299741/medium.webp",
+        "full": "images/commons-159299741/full.webp"
+      },
+      "attribution": {
+        "source": "https://commons.wikimedia.org/wiki/File:20220706_Naturschutzgebiet_S%C3%BCdliche_Fr%C3%B6ttmaninger_Heide_02.jpg",
+        "credit": "Flocci Nivis",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "addedOn": "2026-12-31"
+    }
+  ]
+}

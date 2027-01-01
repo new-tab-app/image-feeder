@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/4/48/PIA20736_Glowing_Gullies_in_Kaiser_Crater_Dunes.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/PIA20736_Glowing_Gullies_in_Kaiser_Crater_Dunes.jpg/1920px-PIA20736_Glowing_Gullies_in_Kaiser_Crater_Dunes.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/4/48/PIA20736_Glowing_Gullies_in_Kaiser_Crater_Dunes.jpg",
+  "width": 2560,
+  "height": 1600,
+  "color": "#534f3a",
+  "luminance": 0.31
+}

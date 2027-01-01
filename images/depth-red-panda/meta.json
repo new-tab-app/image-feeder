@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Panda_%2824986761703%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Red_Panda_%2824986761703%29.jpg/1920px-Red_Panda_%2824986761703%29.jpg"
+  ],
+  "layers": "56ddab84e75d0ea9fc68301edc9a182e0b7fd6eb35d7e1f243f1a94735aecd13",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Panda_%2824986761703%29.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#78776c",
+  "luminance": 0.47
+}

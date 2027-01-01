@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/2/21/Matterhorn%2C_March_2019_%2801%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matterhorn%2C_March_2019_%2801%29.jpg/3840px-Matterhorn%2C_March_2019_%2801%29.jpg"
+  ],
+  "layers": "61f808f513c99e3d1b84df0323d3e22f175b182a4409f4c39d5d193ecc6aa6d6",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/2/21/Matterhorn%2C_March_2019_%2801%29.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#7c90b0",
+  "luminance": 0.56
+}

@@ -1,0 +1,11 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jovian_Tempest.tif/lossy-page1-3840px-Jovian_Tempest.tif.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Jovian_Tempest.tif/lossy-page1-3840px-Jovian_Tempest.tif.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#343639",
+  "luminance": 0.21
+}

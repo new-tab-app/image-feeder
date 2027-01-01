@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/68/Machapuchare_Himal-3797.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Machapuchare_Himal-3797.jpg/3840px-Machapuchare_Himal-3797.jpg"
+  ],
+  "layers": "4c2810eb8a3cf115642661d9e7999a774135163c06ea2e1fa1e71c12522ee834",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/6/68/Machapuchare_Himal-3797.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#696660",
+  "luminance": 0.4
+}

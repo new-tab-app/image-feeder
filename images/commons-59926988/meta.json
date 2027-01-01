@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/b4/Golden_hour_at_bekol_savannah.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Golden_hour_at_bekol_savannah.jpg/1920px-Golden_hour_at_bekol_savannah.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Golden_hour_at_bekol_savannah.jpg",
+  "width": 2500,
+  "height": 1667,
+  "color": "#847a6c",
+  "luminance": 0.49
+}

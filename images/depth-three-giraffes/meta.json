@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/89/Three_giraffes_01.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Three_giraffes_01.jpg/3840px-Three_giraffes_01.jpg"
+  ],
+  "layers": "65826c6f18933b05784c9fd1eca6c9141dd33fd1a706ab8dddf5f0a3cfdc18e7",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/8/89/Three_giraffes_01.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#a6b1b8",
+  "luminance": 0.69
+}

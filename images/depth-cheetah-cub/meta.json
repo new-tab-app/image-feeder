@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/Cheetah_%28Acinonyx_jubatus%29_cub.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Cheetah_%28Acinonyx_jubatus%29_cub.jpg/1920px-Cheetah_%28Acinonyx_jubatus%29_cub.jpg"
+  ],
+  "layers": "13dcd4364fafdc6b6384d76be02f0d1c9ff0442b81f4de0506e38682d3eea22e",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Cheetah_%28Acinonyx_jubatus%29_cub.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#7b714f",
+  "luminance": 0.44
+}

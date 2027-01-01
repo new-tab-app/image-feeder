@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/89/Three_giraffes_01.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Three_giraffes_01.jpg/3840px-Three_giraffes_01.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/8/89/Three_giraffes_01.jpg",
+  "width": 2560,
+  "height": 1703,
+  "color": "#acb3b2",
+  "luminance": 0.7
+}

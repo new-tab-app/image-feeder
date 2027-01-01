@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/4/40/Aurora_australis_dancing_over_an_LED_illuminated_igloo.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Aurora_australis_dancing_over_an_LED_illuminated_igloo.jpg/3840px-Aurora_australis_dancing_over_an_LED_illuminated_igloo.jpg"
+  ],
+  "layers": "5e3e79abf9252a003bda31670841c0b64ed7cbe650cf21ed530b8d9bf54417de",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/4/40/Aurora_australis_dancing_over_an_LED_illuminated_igloo.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#414751",
+  "luminance": 0.28
+}

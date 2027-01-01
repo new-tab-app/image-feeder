@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/3/3f/Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg/1920px-Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg"
+  ],
+  "layers": "13a062988852b5e56a1ae3eaa7563d85a0a50484e48c060fc48a3d376747549a",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#1e1d1f",
+  "luminance": 0.11
+}

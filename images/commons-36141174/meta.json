@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/Prague_skyline_at_dawn.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Prague_skyline_at_dawn.jpg/1920px-Prague_skyline_at_dawn.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Prague_skyline_at_dawn.jpg",
+  "width": 2560,
+  "height": 1549,
+  "color": "#3e302c",
+  "luminance": 0.2
+}

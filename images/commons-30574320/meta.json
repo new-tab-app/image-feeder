@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/6e/Veil_Nebula_-_NGC6960.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Veil_Nebula_-_NGC6960.jpg/1920px-Veil_Nebula_-_NGC6960.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Veil_Nebula_-_NGC6960.jpg",
+  "width": 2560,
+  "height": 1051,
+  "color": "#372334",
+  "luminance": 0.17
+}

@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/ba/Saturn_eclipse.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Saturn_eclipse.jpg/1920px-Saturn_eclipse.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Saturn_eclipse.jpg",
+  "width": 2560,
+  "height": 1262,
+  "color": "#0b0a0b",
+  "luminance": 0.04
+}

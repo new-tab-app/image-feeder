@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sea-otter-morro-bay_13.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Sea-otter-morro-bay_13.jpg/1920px-Sea-otter-morro-bay_13.jpg"
+  ],
+  "layers": "9492a6ec03cb4644f838550f056a7ed5b974267ab1d741d55dbe7945060c031a",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sea-otter-morro-bay_13.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#a09998",
+  "luminance": 0.61
+}

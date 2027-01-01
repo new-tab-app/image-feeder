@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/b/be/Southern_burrowing_owl_%28Athene_cunicularia_cunicularia%29_Colonia.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Southern_burrowing_owl_%28Athene_cunicularia_cunicularia%29_Colonia.jpg/1920px-Southern_burrowing_owl_%28Athene_cunicularia_cunicularia%29_Colonia.jpg"
+  ],
+  "layers": "2636b814e8d0fb70eec1440a98e80b8850f90f74aa4728069bdd4a1685ff1dd2",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/b/be/Southern_burrowing_owl_%28Athene_cunicularia_cunicularia%29_Colonia.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#98b6d6",
+  "luminance": 0.7
+}

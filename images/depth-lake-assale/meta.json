@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ethiopia_-_Lake_Assale.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Ethiopia_-_Lake_Assale.jpg/1920px-Ethiopia_-_Lake_Assale.jpg"
+  ],
+  "layers": "d6cdfbe3ff35981fd29baf201212296fd2f118e05fe81256168c15a1ba0d848d",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ethiopia_-_Lake_Assale.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#6e5c8f",
+  "luminance": 0.39
+}

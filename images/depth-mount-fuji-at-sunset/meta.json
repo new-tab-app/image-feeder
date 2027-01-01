@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/66/Mount_Fuji_at_sunset%2C_March_2025.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Mount_Fuji_at_sunset%2C_March_2025.jpg/3840px-Mount_Fuji_at_sunset%2C_March_2025.jpg"
+  ],
+  "layers": "0ed3d06670e0a6da82cbdbb917ba4701c6d3413389105883df25b2f00e32c544",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/6/66/Mount_Fuji_at_sunset%2C_March_2025.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#9199a9",
+  "luminance": 0.6
+}

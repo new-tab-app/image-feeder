@@ -1,0 +1,13 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/Batok%2C_view_from_Bromo_volcano%2C_Java%2C_Indonesia%2C_20220820_0539_9409.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Batok%2C_view_from_Bromo_volcano%2C_Java%2C_Indonesia%2C_20220820_0539_9409.jpg/3840px-Batok%2C_view_from_Bromo_volcano%2C_Java%2C_Indonesia%2C_20220820_0539_9409.jpg"
+  ],
+  "layers": "280474b4b6e771e057a5e959a83f759fc153bbe74a1d22f5c7104c047f9212ed",
+  "from": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Batok%2C_view_from_Bromo_volcano%2C_Java%2C_Indonesia%2C_20220820_0539_9409.jpg",
+  "width": 2560,
+  "height": 1440,
+  "color": "#7c6e6a",
+  "luminance": 0.44
+}

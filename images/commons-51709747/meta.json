@@ -1,0 +1,11 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Golden_Gate_Bridge%2C_San_Francisco%2C_California_LCCN2013633353.tif/lossy-page1-3840px-Golden_Gate_Bridge%2C_San_Francisco%2C_California_LCCN2013633353.tif.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Golden_Gate_Bridge%2C_San_Francisco%2C_California_LCCN2013633353.tif/lossy-page1-3840px-Golden_Gate_Bridge%2C_San_Francisco%2C_California_LCCN2013633353.tif.jpg",
+  "width": 2560,
+  "height": 1707,
+  "color": "#303342",
+  "luminance": 0.21
+}

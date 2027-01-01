@@ -1,0 +1,12 @@
+{
+  "recipe": 1,
+  "downloads": [
+    "https://upload.wikimedia.org/wikipedia/commons/0/02/NGC_2683_Spiral_galaxy.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/NGC_2683_Spiral_galaxy.jpg/1920px-NGC_2683_Spiral_galaxy.jpg"
+  ],
+  "from": "https://upload.wikimedia.org/wikipedia/commons/0/02/NGC_2683_Spiral_galaxy.jpg",
+  "width": 2560,
+  "height": 1326,
+  "color": "#282728",
+  "luminance": 0.16
+}
