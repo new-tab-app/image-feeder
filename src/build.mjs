@@ -12,7 +12,14 @@
  * new one that fails is left out and tried again on the next run.
  */
 import { createHash } from "node:crypto"
-import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises"
+import {
+  copyFile,
+  mkdir,
+  readdir,
+  readFile,
+  rm,
+  writeFile
+} from "node:fs/promises"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 import { parseArgs } from "node:util"
@@ -134,8 +141,19 @@ async function prune(imagesDir, keep) {
   }
 }
 
+/** Publishes the models the extension downloads when someone first needs them */
+async function copyModels(modelsDir, outDir) {
+  await mkdir(join(outDir, "models"), { recursive: true })
+  for (const name of await readdir(modelsDir)) {
+    if (name.endsWith(".bin")) {
+      await copyFile(join(modelsDir, name), join(outDir, "models", name))
+    }
+  }
+}
+
 export async function build({
   catalogDir = join(ROOT, "catalog"),
+  modelsDir = join(ROOT, "models"),
   outDir = join(ROOT, "site"),
   only,
   download = createDownloader(),
@@ -182,6 +200,7 @@ export async function build({
     throw new Error("No picture could be built; nothing was published")
   }
   await prune(imagesDir, new Set(catalog.items.map(({ id }) => id)))
+  await copyModels(modelsDir, outDir)
   const published = {
     version: CATALOG_VERSION,
     generatedAt: now.toISOString(),

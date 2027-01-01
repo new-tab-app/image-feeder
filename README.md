@@ -101,6 +101,18 @@ changes to be named. These entries also publish `files.foreground`,
 `files.foregroundMedium` and `peak`. Extensions that can't show depth pictures
 skip them.
 
+## Cutout model (`models/`)
+
+Users can add depth to their own photos. That happens on their device: the first
+time, the extension downloads `models/cutout-v1.bin` (2.3 MB) from the published
+site and keeps it. No photo is sent anywhere.
+
+The file is data, not code: the weights of U²-Netp from
+[U²-Net](https://github.com/xuebinqin/U-2-Net) by Xuebin Qin and others
+(Apache License 2.0), converted to half precision by `models/convert.py`. The
+extension checks its SHA-256, so **never change a published model**: add
+`cutout-v2.bin` next to it and keep the old one for older extensions.
+
 ## Published format (`catalog.json`, version 1)
 
 ```json

@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto"
 import { mkdtemp, readFile, rm, stat, writeFile, mkdir } from "node:fs/promises"
 import { tmpdir } from "node:os"
 import { join } from "node:path"
@@ -108,6 +109,11 @@ describe("build", () => {
     const catalog = await run(async (url) => pictures[url])
 
     expect(catalog.version).toBe(1)
+    // The exact file the extension expects (its SHA-256 is pinned there)
+    const model = await readFile(join(dir, "site", "models", "cutout-v1.bin"))
+    expect(createHash("sha256").update(model).digest("hex")).toBe(
+      "e3c705f595ddbb0a65804691f73857bd81aeaf8cf66008e85ab56184454bb2f1"
+    )
     expect(catalog.items.map(({ id }) => id)).toEqual(["red", "blue"])
     const [red, blue] = catalog.items
     expect(red).toMatchObject({
