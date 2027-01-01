@@ -80,7 +80,7 @@ npm run build            # builds everything into ./site (downloads every pictur
 
 ## Depth pictures
 
-A `depth` picture lets the extension's clock stand behind a mountain or a dune.
+A `depth` picture lets the extension's clock stand behind a mountain, a building or an animal.
 It is a separate entry in the `depth` collection, so the plain photo can stay in
 its own. Its id starts with `depth-` (the extension relies on this to pick white
 text), and it needs three more things:
@@ -93,8 +93,10 @@ text), and it needs three more things:
 - `catalog/masks/<id>.png`: the cutout, 2560×1440, white where the subject is
   and black where the sky is.
 
-Choose subjects with a clear outline against the sky; trees, fur and grass
-don't cut out well. End `credit` with "(cropped)", since CC licenses ask for
+Choose a subject with a clear outline and enough empty picture above it for the
+clock (its top at least a fifth of the way down the crop), and a crop at least
+1600px wide. The cutouts are made once, by hand or with a segmentation model,
+and checked by eye; no model runs in this repository. End `credit` with "(cropped)", since CC licenses ask for
 changes to be named. These entries also publish `files.foreground`,
 `files.foregroundMedium` and `peak`. Extensions that can't show depth pictures
 skip them.
